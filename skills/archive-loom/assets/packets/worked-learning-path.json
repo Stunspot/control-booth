@@ -1,0 +1,62 @@
+{
+  "kind": "learning-path",
+  "title": "A three-step route: distinguish a blocked task from an urgent interruption",
+  "body": "This route uses invented editing and incident-desk accounts. It teaches three distinctions; it does not establish an optimal work limit. Work through steps 1–3 in order. Try each case before opening its feedback. If your answer treats starts as completions, return to step 1; if any blocked task becomes an emergency, revisit step 2; if you transfer a policy because both accounts say \"work\", revisit step 3. A finished reading or checked playlist does not establish mastery. Use a genuinely new case later to assess whether the distinction transfers.",
+  "source_ids": [
+    "s-9fae05b0cd7ba047f81c6718",
+    "s-cb9fdccffd854cc1dc5c3783"
+  ],
+  "concept_ids": [
+    "example-visible-commitments",
+    "example-recorded-exception",
+    "example-urgent-slot",
+    "example-outcome-choice"
+  ],
+  "steps": [
+    {
+      "title": "Distinguish starts from completed outcomes",
+      "explanation": "Read s-9fae05b0cd7ba047f81c6718 at 00:00–00:24. Name the difference between activity and output. Practice: suggest one question that would expose unfinished commitments. Check: your question asks about completion as well as starts.",
+      "source_ids": [
+        "s-9fae05b0cd7ba047f81c6718"
+      ],
+      "concept_ids": [
+        "example-visible-commitments"
+      ],
+      "practice": "A new fictional team starts twelve drafts and finishes four this week. Last week it started eight and finished four. What output improvement can you report, and what is still unknown?",
+      "feedback": "Reported completions did not increase: four in each week. More starts establish activity, not improved output. You cannot infer quality, duration, waste or failure from these counts. A response saying twelve completed jobs confuses the exact quantity being assessed; reread source s-9fae05b0cd7ba047f81c6718 at 00:00–00:16."
+    },
+    {
+      "title": "Specify an exception and its cost",
+      "explanation": "Compare s-9fae05b0cd7ba047f81c6718 at 00:24–00:32 with s-cb9fdccffd854cc1dc5c3783 at 00:00–00:16. State the different triggers and what remains visible. Check: you distinguish blocked work from urgent work.",
+      "source_ids": [
+        "s-9fae05b0cd7ba047f81c6718",
+        "s-cb9fdccffd854cc1dc5c3783"
+      ],
+      "concept_ids": [
+        "example-recorded-exception",
+        "example-urgent-slot"
+      ],
+      "practice": "One editor is waiting for an ordinary reply; elsewhere a service is down. Explain why these are different triggers. For each proposed exception, name what must remain visible before changing the queue.",
+      "feedback": "The editing case is blocked progress; the incident case is an urgent interruption with an explicit duty lead and displaced planned work. A blocked reply alone does not establish an emergency. Record the blockage or urgency rationale and the affected commitment. If your answer says merely \"both need flexibility\", it has not distinguished the failure mechanism. Compare source s-9fae05b0cd7ba047f81c6718 at 00:24–00:32 with s-cb9fdccffd854cc1dc5c3783 at 00:00–00:16."
+    },
+    {
+      "title": "Check transfer conditions",
+      "explanation": "Read s-cb9fdccffd854cc1dc5c3783 at 00:24–00:40. Explain why restoration time changes the evaluation. Check: your transfer statement includes a boundary rather than claiming the two policies are interchangeable.",
+      "source_ids": [
+        "s-cb9fdccffd854cc1dc5c3783"
+      ],
+      "concept_ids": [
+        "example-outcome-choice"
+      ],
+      "practice": "A manager wants to copy the urgent-slot policy into editing because both teams finished four jobs. Is that enough evidence? State the missing comparison and one observation that could change your recommendation.",
+      "feedback": "No. The incident account also values time to restore service; equal completion counts conceal that goal. Ask which editing outcome the copied policy should improve and compare it under relevant conditions. A measured reduction in the chosen delay, with displaced work recorded, could inform a local trial. Neither fictional transcript supplies that result or a universal optimum. If your explanation cites only the shared topic or count, reread s-cb9fdccffd854cc1dc5c3783 at 00:24–00:40."
+    }
+  ],
+  "source_hashes": {
+    "s-9fae05b0cd7ba047f81c6718": "d5159e973369df7e9f66c897c696238a033036d208c4af2c0c10af479674a132",
+    "s-cb9fdccffd854cc1dc5c3783": "d52af288b7b389914094e21f0199c051311488463580d8a0a2d02ca31c61c8c8"
+  },
+  "readiness": "authored",
+  "learning_goal": "Given a new workflow case, distinguish activity from completion, identify the actual exception trigger and cost, and choose the outcome needed to judge transfer.",
+  "prerequisites": "No prior management theory required. Read the two forty-second fictional transcripts first; this is an analytical exercise, not a validated workplace intervention."
+}

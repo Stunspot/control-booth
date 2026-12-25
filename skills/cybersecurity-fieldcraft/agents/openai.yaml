@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cybersecurity Fieldcraft"
+  short_description: "🛡️ Threat assessment, hardening, and incident response."
+  default_prompt: "Use $cybersecurity-fieldcraft to assess this security concern and complete the useful defensive work within my authority."

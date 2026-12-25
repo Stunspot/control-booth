@@ -1,0 +1,21 @@
+{
+  "name": "control-booth",
+  "version": "1.0.0",
+  "description": "🎚️ Voice-first live builds, swarms, and on-air safety.",
+  "author": {
+    "name": "Collaborative Dynamics",
+    "email": "stunspot@collaborative-dynamics.com"
+  },
+  "license": "LicenseRef-MITNC-1.1",
+  "skills": "./skills",
+  "keywords": [
+    "control-booth",
+    "cal-riggs",
+    "mind-v2",
+    "novarag",
+    "associative-memory",
+    "live-coding",
+    "streaming",
+    "game-dev"
+  ]
+}

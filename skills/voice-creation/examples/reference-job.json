@@ -1,0 +1,35 @@
+{
+  "format": "voice-creation-job/v1",
+  "title": "Authorized reference continuation",
+  "backend": {
+    "name": "qwen3-llama",
+    "executable": "REPLACE_WITH_ABSOLUTE_LLAMA_TTS_PATH",
+    "model": "REPLACE_WITH_ABSOLUTE_QWEN_BASE_GGUF_PATH",
+    "mmproj": "REPLACE_WITH_ABSOLUTE_QWEN_MMPROJ_GGUF_PATH",
+    "model_revision": "ca27d74bc954b73dadab5b71ca265d87fc861a7c",
+    "device": "cpu"
+  },
+  "voice": {
+    "mode": "clone",
+    "reference_audio": "REPLACE_WITH_ABSOLUTE_PREPARED_REFERENCE_WAV_PATH",
+    "reference_text": "Replace with the exact words audible in the selected reference clip.",
+    "reference_sha256": "",
+    "authorization_basis": "",
+    "authorization_note": ""
+  },
+  "settings": {
+    "seed": 42,
+    "timeout_seconds": 600,
+    "language": "en",
+    "controls": {}
+  },
+  "output_dir": "audition-audio",
+  "segments": [
+    {
+      "id": "line-0001",
+      "text": "The next morning, the platform looked ordinary again. Only the blue lamp suggested that something had changed.",
+      "direction": ""
+    }
+  ],
+  "pronunciations": {}
+}

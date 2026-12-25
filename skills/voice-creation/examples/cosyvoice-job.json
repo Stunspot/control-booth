@@ -1,0 +1,26 @@
+{
+  "format": "voice-creation-job/v1",
+  "title": "Directed reference audition",
+  "policy": {"location": "local", "billing": "no-charge"},
+  "backend": {
+    "name": "cosyvoice3",
+    "python": "ABSOLUTE_PATH_TO_COSYVOICE_ENV_PYTHON",
+    "source_dir": "ABSOLUTE_PATH_TO_COSYVOICE_REPOSITORY",
+    "model_dir": "ABSOLUTE_PATH_TO_COSYVOICE3_SNAPSHOT",
+    "model_revision": "29e01c4e8d000f4bcd70751be16fa94bf3d85a18",
+    "device": "cuda"
+  },
+  "voice": {
+    "mode": "clone",
+    "reference_audio": "reference.wav",
+    "reference_text": "The exact words spoken in the authorized reference.",
+    "reference_sha256": "",
+    "authorization_basis": "",
+    "authorization_note": ""
+  },
+  "settings": {"seed": 42, "timeout_seconds": 600, "controls": {"speed": 1.0, "threads": 4}},
+  "output_dir": "cosyvoice-audition",
+  "segments": [
+    {"id": "line-0001", "text": "Welcome back. Your story is ready to begin.", "direction": "Speak slowly and happily."}
+  ]
+}

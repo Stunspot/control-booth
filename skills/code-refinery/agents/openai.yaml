@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Refinery"
+  short_description: "⚙️ Faster programs, lower costs, and easier maintenance."
+  default_prompt: "Use $code-refinery to improve this program. Find the most consequential waste or friction, make a worthwhile change, and show the observed benefit and tradeoff."

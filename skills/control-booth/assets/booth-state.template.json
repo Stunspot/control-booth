@@ -1,0 +1,23 @@
+{
+  "schema": "control-booth-state/v1",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "session": {
+    "id": "live-booth",
+    "obs_live": true,
+    "worker_cap": 4
+  },
+  "active_focus": {
+    "prototype_id": null,
+    "subsystem": null
+  },
+  "last_cut": {
+    "prototype_id": null,
+    "surface": null,
+    "checkpoint": null,
+    "at": null
+  },
+  "prototypes": [],
+  "departments": [],
+  "parked_riffs": [],
+  "living_aliases": {}
+}

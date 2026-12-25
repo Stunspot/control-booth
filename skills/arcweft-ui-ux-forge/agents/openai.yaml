@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcweft UI/UX Forge"
+  short_description: "🧭 Usable, accessible app experience design."
+  default_prompt: "Use $arcweft-ui-ux-forge to design, create, evaluate, or repair this application's interface for its actual platform and users."

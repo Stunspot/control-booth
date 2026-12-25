@@ -1,0 +1,14 @@
+{
+  "format": "voice-creation-job/v1",
+  "title": "My chosen voice tool",
+  "policy": {"location": "local", "billing": "no-charge"},
+  "backend": {
+    "name": "external", "route_id": "my-local-tool", "model_revision": "YOUR_MODEL_VERSION",
+    "tool": "YOUR_ACTUAL_LOCAL_TOOL", "location": "local", "billing": "no-charge",
+    "direction_support": "prose", "voice_id": "YOUR_SELECTED_VOICE_ID"
+  },
+  "voice": {"mode": "preset", "authorization_note": ""},
+  "settings": {},
+  "output_dir": "external-audition",
+  "segments": [{"id": "line-0001", "text": "Welcome back. Your story is ready to begin.", "direction": "Warm and reassuring."}]
+}

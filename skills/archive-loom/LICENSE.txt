@@ -1,0 +1,6 @@
+Archive Loom
+Copyright (c) 2026 Collaborative Dynamics. All rights reserved.
+
+Use and access are governed by the applicable Collaborative Dynamics customer agreement. This package does not add a separate public redistribution grant.
+
+Owner-supplied canonical materials retain their existing ownership and notices. Optional external software is not included and remains governed by its own terms. See THIRD-PARTY-NOTICES.md.

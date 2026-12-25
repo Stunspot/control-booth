@@ -1,0 +1,15 @@
+{
+  "format": "voice-creation-job/v1",
+  "title": "ElevenLabs selected-voice audition",
+  "policy": {"location": "cloud", "billing": "no-charge"},
+  "backend": {
+    "name": "external", "route_id": "elevenlabs-v3", "model_revision": "eleven_v3",
+    "tool": "ElevenLabs API or an available ElevenLabs connector",
+    "location": "cloud", "billing": "unknown", "direction_support": "tags",
+    "voice_id": "YOUR_SELECTED_VOICE_ID"
+  },
+  "voice": {"mode": "preset", "authorization_note": ""},
+  "settings": {},
+  "output_dir": "elevenlabs-audition",
+  "segments": [{"id": "line-0001", "text": "Welcome back. Your story is ready to begin.", "direction": "[whispers]"}]
+}

@@ -1,0 +1,40 @@
+:root {
+  color-scheme: light;
+  --background: #f7f7f4;
+  --surface: #ffffff;
+  --text: #202124;
+  --muted: #545860;
+  --accent: #2347a3;
+  --accent-text: #ffffff;
+  --border: #8b9099;
+  --focus: #a43c00;
+  --error: #9d1c1c;
+  --error-surface: #fff1f1;
+  --success: #176b3a;
+  --success-surface: #edf8f1;
+  --space: clamp(1rem, 2vw, 1.5rem);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--text); }
+.skip-link { position: absolute; inset-block-start: .5rem; inset-inline-start: .5rem; padding: .75rem 1rem; background: var(--surface); color: var(--text); transform: translateY(-160%); z-index: 2; }
+.skip-link:focus { transform: translateY(0); }
+.site-header, main, footer { width: min(100% - 2rem, 48rem); margin-inline: auto; }
+.site-header, main { padding-block: var(--space); }
+main section { padding: var(--space); background: var(--surface); border: 1px solid var(--border); border-radius: .5rem; }
+.eyebrow, .help, footer { color: var(--muted); }
+.field { margin-block: 1.5rem; }
+label { display: block; font-weight: 700; }
+input { width: 100%; min-height: 2.75rem; margin-block-start: .25rem; padding: .625rem; border: 2px solid var(--border); border-radius: .25rem; font: inherit; }
+button { min-height: 2.75rem; padding: .625rem 1rem; border: 2px solid var(--accent); border-radius: .25rem; background: var(--accent); color: var(--accent-text); font: inherit; font-weight: 700; cursor: pointer; }
+button.secondary { background: var(--surface); color: var(--accent); }
+a:focus-visible, button:focus-visible, input:focus-visible, [tabindex="-1"]:focus-visible { outline: .25rem solid var(--focus); outline-offset: .2rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.notice { padding: 1rem; border-inline-start: .35rem solid; }
+.notice-error { background: var(--error-surface); border-color: var(--error); }
+.notice-success { background: var(--success-surface); border-color: var(--success); }
+.error { color: var(--error); font-weight: 700; }
+[hidden] { display: none !important; }
+@media (max-width: 30rem) { .actions { align-items: stretch; flex-direction: column; } button { width: 100%; } }
+@media (prefers-reduced-motion: no-preference) { .skip-link { transition: transform 120ms ease-out; } }

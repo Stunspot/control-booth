@@ -1,0 +1,8 @@
+{
+  "as_of": "2026-06-30",
+  "platform": "example-social",
+  "posts": [
+    {"id": "p1", "format": "single_image", "impressions": 2100, "replies": 8, "comments": 12, "saves": 94, "shares": 19, "clicks": 17},
+    {"id": "p2", "format": "short_video", "impressions": 4800, "replies": 15, "comments": 28, "saves": 121, "shares": 31, "clicks": 22}
+  ]
+}

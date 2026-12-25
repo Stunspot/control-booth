@@ -1,0 +1,8 @@
+interface:
+  display_name: "Orpheus Music Creation"
+  short_description: "🎼 Scores, lyrics, arrangements, Suno prompts and songs."
+  icon_small: "./assets/orpheus.png"
+  icon_large: "./assets/orpheus.png"
+  default_prompt: "Use $orpheus-music-creation to develop my musical idea into a score, lyrics, a Suno prompt, or a song through my connected Suno tools."
+policy:
+  allow_implicit_invocation: true

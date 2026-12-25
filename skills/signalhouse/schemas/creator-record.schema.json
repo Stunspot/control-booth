@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://collaborativedynamics.example/signalhouse/creator-record.schema.json",
+  "title": "Signalhouse Creator Record",
+  "type": "object",
+  "required": ["signalhouse_version", "creator", "inputs", "audience", "platform", "strategy", "content_items", "participation", "business", "measurement", "governance", "learnings"],
+  "properties": {
+    "signalhouse_version": {"const": "0.2.0"},
+    "creator": {"type": "object"},
+    "inputs": {"type": "array"},
+    "audience": {"type": "object"},
+    "platform": {"type": "object"},
+    "strategy": {"type": "object"},
+    "content_items": {"type": "array"},
+    "participation": {"type": "object"},
+    "business": {"type": "object"},
+    "measurement": {"type": "object"},
+    "governance": {"type": "object"},
+    "learnings": {"type": "array"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,11 @@
+{
+  "format": "cd-token-handoff/v1",
+  "source_revision": "example-only",
+  "active_set_order": ["base", "light"],
+  "themes": {"light": ["base", "light"], "dark": ["base", "dark"]},
+  "sets": {
+    "base": {"color": {"ink": {"$type": "color", "$value": "#172033"}, "paper": {"$type": "color", "$value": "#ffffff"}}},
+    "light": {"surface": {"$type": "color", "$value": "{color.paper}"}, "text": {"$type": "color", "$value": "{color.ink}"}},
+    "dark": {"surface": {"$type": "color", "$value": "{color.ink}"}, "text": {"$type": "color", "$value": "{color.paper}"}}
+  }
+}

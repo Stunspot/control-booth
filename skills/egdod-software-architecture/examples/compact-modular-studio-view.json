@@ -1,0 +1,28 @@
+{
+  "format": "cd-architecture-view/v1",
+  "view_id": "VIEW-DEMO-ASSET-ADMISSION",
+  "title": "Human-gated asset admission",
+  "view_type": "interaction",
+  "theme": "dark",
+  "purpose": {"audience": "Studio decision owner and implementation planner", "decision": "Show why a proposed asset cannot promote itself into a production build", "concerns": ["human authority", "immutable candidate custody", "provenance"]},
+  "source": {"case_id": "ARC-DEMO-ASSET-APPROVAL", "case_digest": "ea8150a9234fa36ac4c1a8b5bb5fdbac8065ea27b7e1857aa7c5f30f51af8239", "case_artifact": "examples/compact-modular-studio-example.md"},
+  "nodes": [
+    {"id": "creative-brief", "label": "Creative Brief", "role": "human", "evidence_state": "documented", "rank": 0, "lane": 1, "summary": "Owns creative intent, constraints, acceptance cues, and the accountable creative owner.", "source_refs": ["examples/compact-modular-studio-example.md#responsibility-topology"]},
+    {"id": "asset-workbench", "label": "Asset Workbench", "role": "module", "evidence_state": "proposed", "rank": 1, "lane": 1, "summary": "Owns the draft lifecycle, not approval or promotion.", "source_refs": ["examples/compact-modular-studio-example.md#responsibility-topology"]},
+    {"id": "candidate-store", "label": "Candidate Store", "role": "state-store", "evidence_state": "proposed", "rank": 2, "lane": 2, "summary": "Owns immutable candidate bytes, digest, lifecycle, and exact-digest retrieval.", "source_refs": ["examples/compact-modular-studio-example.md#orchestration-and-state"]},
+    {"id": "provenance-ledger", "label": "Provenance Ledger", "role": "state-store", "evidence_state": "proposed", "rank": 3, "lane": 1, "summary": "Owns immutable evidence packets and lineage identifiers.", "source_refs": ["examples/compact-modular-studio-example.md#submit-candidate"]},
+    {"id": "evaluation", "label": "Evaluation", "role": "module", "evidence_state": "proposed", "rank": 4, "lane": 1, "summary": "Owns findings against the exact frozen candidate and cannot accept it.", "source_refs": ["examples/compact-modular-studio-example.md#request-evaluation"]},
+    {"id": "human-approval", "label": "Human Approval", "role": "human", "evidence_state": "proposed", "rank": 5, "lane": 1, "summary": "Owns approve, reject, or request-changes decisions bound to an exact digest.", "source_refs": ["examples/compact-modular-studio-example.md#record-human-decision"]},
+    {"id": "build-promotion", "label": "Build Promotion", "role": "module", "evidence_state": "proposed", "rank": 6, "lane": 1, "summary": "Enforces approved-candidate and evidence invariants; denial has no production side effect.", "source_refs": ["examples/compact-modular-studio-example.md#promote-to-build"]}
+  ],
+  "edges": [
+    {"id": "brief-guides-workbench", "from": "creative-brief", "to": "asset-workbench", "kind": "control", "label": "creative constraints", "evidence_state": "documented", "source_refs": ["examples/compact-modular-studio-example.md#responsibility-topology"]},
+    {"id": "workbench-freezes-candidate", "from": "asset-workbench", "to": "candidate-store", "kind": "command", "label": "freeze candidate", "evidence_state": "proposed", "source_refs": ["examples/compact-modular-studio-example.md#orchestration-and-state"]},
+    {"id": "candidate-evidence-packet", "from": "candidate-store", "to": "provenance-ledger", "kind": "artifact", "label": "exact digest", "evidence_state": "proposed", "source_refs": ["examples/compact-modular-studio-example.md#submit-candidate"]},
+    {"id": "ledger-requests-evaluation", "from": "provenance-ledger", "to": "evaluation", "kind": "command", "label": "request evaluation", "evidence_state": "proposed", "source_refs": ["examples/compact-modular-studio-example.md#request-evaluation"]},
+    {"id": "evaluation-informs-approval", "from": "evaluation", "to": "human-approval", "kind": "artifact", "label": "versioned findings", "evidence_state": "proposed", "source_refs": ["examples/compact-modular-studio-example.md#request-evaluation"]},
+    {"id": "approval-authorizes-promotion", "from": "human-approval", "to": "build-promotion", "kind": "human-gate", "label": "signed decision", "evidence_state": "proposed", "source_refs": ["examples/compact-modular-studio-example.md#record-human-decision", "examples/compact-modular-studio-example.md#promote-to-build"]},
+    {"id": "candidate-binds-promotion", "from": "candidate-store", "to": "build-promotion", "kind": "reads", "label": "exact digest retrieval", "evidence_state": "proposed", "source_refs": ["examples/compact-modular-studio-example.md#promote-to-build"]},
+    {"id": "ledger-binds-promotion", "from": "provenance-ledger", "to": "build-promotion", "kind": "reads", "label": "complete provenance", "evidence_state": "proposed", "source_refs": ["examples/compact-modular-studio-example.md#promote-to-build"]}
+  ]
+}

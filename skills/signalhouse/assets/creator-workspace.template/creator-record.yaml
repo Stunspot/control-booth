@@ -1,0 +1,56 @@
+{
+  "signalhouse_version": "0.2.0",
+  "record_updated": null,
+  "creator": {
+    "name": null,
+    "niche": null,
+    "point_of_view": null,
+    "voice_evidence": [],
+    "constraints": [],
+    "energy_budget": null,
+    "non_negotiables": []
+  },
+  "inputs": [],
+  "audience": {
+    "hypotheses": [],
+    "evidence": [],
+    "unknowns": []
+  },
+  "platform": {
+    "observations": [],
+    "assumptions": []
+  },
+  "strategy": {
+    "creator_thesis": null,
+    "pillars": [],
+    "signature_archetype": null,
+    "two_week_rhythm": [],
+    "diagnostic": []
+  },
+  "content_items": [],
+  "participation": {
+    "plan": [],
+    "ugc": [],
+    "bridge": null
+  },
+  "business": {
+    "owned_assets": [],
+    "offers": [],
+    "offer_fit": "not_yet",
+    "clickpath": [],
+    "revenue_risks": []
+  },
+  "measurement": {
+    "metric_definitions": [],
+    "experiments": [],
+    "results": [],
+    "interpretations": []
+  },
+  "governance": {
+    "rights": [],
+    "disclosures": [],
+    "approvals": [],
+    "risks": []
+  },
+  "learnings": []
+}

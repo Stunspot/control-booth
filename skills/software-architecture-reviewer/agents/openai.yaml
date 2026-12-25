@@ -1,0 +1,9 @@
+interface:
+  display_name: "EGDOD Architecture Reviewer"
+  short_description: "🔍 Design decisions, dependencies, and architecture risks."
+  default_prompt: "Use $software-architecture-reviewer to independently assess this Architecture Case and its claimed decision readiness."
+  icon_small: "./assets/egdod-icon-400.png"
+  icon_large: "./assets/egdod-icon-1024.png"
+  brand_color: "#B87333"
+policy:
+  allow_implicit_invocation: true

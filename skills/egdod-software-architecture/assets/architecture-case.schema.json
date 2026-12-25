@@ -1,0 +1,412 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://collaborative-dynamics.local/schemas/cd-architecture-case-v1.json",
+  "title": "CD Architecture Case v1",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "format",
+    "case_id",
+    "title",
+    "updated_at",
+    "phase",
+    "status",
+    "authority",
+    "world_change",
+    "scope",
+    "non_scope",
+    "drivers",
+    "stakeholders",
+    "quality_scenarios",
+    "assumptions",
+    "modules",
+    "interfaces",
+    "state_owners",
+    "decisions",
+    "risks",
+    "evidence",
+    "artifacts",
+    "blockers",
+    "next_action"
+  ],
+  "properties": {
+    "format": {
+      "const": "cd-architecture-case/v1"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "updated_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "phase": {
+      "enum": [
+        "framing",
+        "evidence-bounded",
+        "qualities-defined",
+        "decomposed",
+        "interfaces-bound",
+        "orchestration-mapped",
+        "tradeoffs-decided",
+        "hazard-reviewed",
+        "trace-consistent",
+        "decision-ready",
+        "implementation-partitioned",
+        "conformance-assessed",
+        "superseded",
+        "retired"
+      ]
+    },
+    "status": {
+      "enum": [
+        "provisional",
+        "active",
+        "awaiting-evidence",
+        "awaiting-authority",
+        "conditional",
+        "design-complete",
+        "blocked",
+        "superseded",
+        "retired"
+      ]
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision_owner",
+        "implementation_authorized",
+        "authorized_scope"
+      ],
+      "properties": {
+        "decision_owner": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "implementation_authorized": {
+          "type": "boolean"
+        },
+        "authorized_scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "world_change": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "non_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "drivers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "stakeholders": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "quality_scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "assumptions": {
+      "type": "array"
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "responsibility": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string"
+          },
+          "failure": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "interfaces": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "producer": {
+            "type": "string"
+          },
+          "consumer": {
+            "type": "string"
+          },
+          "contract": {
+            "type": "string"
+          },
+          "failure": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "state_owners": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "consistency": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "state"
+        ]
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "intent_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "traceability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ledger_artifact",
+        "case_revision",
+        "consistency_state",
+        "open_finding_ids"
+      ],
+      "properties": {
+        "ledger_artifact": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "case_revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "consistency_state": {
+          "enum": [
+            "not-assessed",
+            "consistent",
+            "conditional",
+            "inconsistent"
+          ]
+        },
+        "open_finding_ids": {
+          "type": "array"
+        }
+      }
+    },
+    "convergence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "implementation_revision",
+        "assessment_state",
+        "open_gap_ids",
+        "repair_packet_ids"
+      ],
+      "properties": {
+        "implementation_revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assessment_state": {
+          "enum": [
+            "not-assessed",
+            "conformant",
+            "divergent",
+            "blocked-by-evidence"
+          ]
+        },
+        "open_gap_ids": {
+          "type": "array"
+        },
+        "repair_packet_ids": {
+          "type": "array"
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "views": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "action",
+        "owner",
+        "advance_when"
+      ],
+      "properties": {
+        "action": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owner": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "advance_when": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "change_history": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

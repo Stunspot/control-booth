@@ -1,0 +1,323 @@
+{
+  "schema": "control-booth-loadout/v1",
+  "product": "Control Booth",
+  "version": "1.0.0",
+  "engine_version": "7.0.0",
+  "mind_version": "2.0.0",
+  "license": "LICENSE.md",
+  "software_license": "LicenseRef-MITNC-1.1",
+  "front_door": "control-booth",
+  "skill_count": 38,
+  "faculty_core_count": 19,
+  "associative_memory": {
+    "engine": "skills/nova-operations/scripts/novarag_engine.py",
+    "hook": "skills/nova-operations/scripts/novarag_hook.py",
+    "default_rig": "instant",
+    "vram_required_mb": 0,
+    "rigs": [
+      "instant",
+      "ollama",
+      "byo_api"
+    ]
+  },
+  "groups": [
+    {
+      "id": "front-door-and-booth",
+      "title": "Control Booth, Cal Riggs & MIND v2.0.0",
+      "skills": [
+        "control-booth",
+        "nova-operations"
+      ]
+    },
+    {
+      "id": "memory-and-associative-spine",
+      "title": "Time, World, Self & Associative Memory",
+      "skills": [
+        "cognitive-continuity",
+        "commonplace",
+        "yammerknit",
+        "rupert-giles-knowledge-steward",
+        "answerlayer",
+        "agent-striving",
+        "dunbar",
+        "corkboard",
+        "privacy-redline"
+      ]
+    },
+    {
+      "id": "engineering-swarms-and-rig",
+      "title": "Live Engineering, Swarms, Verification & Rig Survival",
+      "skills": [
+        "agentic-coding",
+        "agent-swarm-orchestration",
+        "software-verification",
+        "verification-reviewer",
+        "build",
+        "beryl-it-tech",
+        "it-work-reviewer",
+        "arcweft-ui-ux-forge",
+        "egdod-software-architecture",
+        "software-architecture-reviewer",
+        "code-refinery",
+        "cybersecurity-fieldcraft"
+      ]
+    },
+    {
+      "id": "game-audio-and-visual-craft",
+      "title": "Game Design, Audio, Voice & Visual Craft",
+      "skills": [
+        "play-foundry",
+        "orpheus-music-creation",
+        "voice-creation",
+        "bloomfield-theme-studio",
+        "gridmason",
+        "ludis-continuum"
+      ]
+    },
+    {
+      "id": "stream-research-creator-and-projects",
+      "title": "Stream Research, VOD Mining, Creator Growth & Project Control",
+      "skills": [
+        "praxis-mine",
+        "current-intelligence-observatory",
+        "omnara-deep-research",
+        "retrieval-intelligence",
+        "retrieval-reviewer",
+        "archive-loom",
+        "promptcraft",
+        "signalhouse",
+        "dennis-stratton-project-management"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "agent-striving",
+      "name": "agent-striving",
+      "description": "🏹 Durable goals and resumed pursuits across interruption.",
+      "path": "skills/agent-striving/SKILL.md"
+    },
+    {
+      "id": "agent-swarm-orchestration",
+      "name": "agent-swarm-orchestration",
+      "description": "🐝 Shared agent work, delegation, and result synthesis.",
+      "path": "skills/agent-swarm-orchestration/SKILL.md"
+    },
+    {
+      "id": "agentic-coding",
+      "name": "agentic-coding",
+      "description": "🧭 Repository context, safe edits, and change delivery.",
+      "path": "skills/agentic-coding/SKILL.md"
+    },
+    {
+      "id": "answerlayer",
+      "name": "answerlayer",
+      "description": "🔄 Guidance updates grounded in new facts.",
+      "path": "skills/answerlayer/SKILL.md"
+    },
+    {
+      "id": "archive-loom",
+      "name": "archive-loom",
+      "description": "🧵 Videos, transcripts, connected notes, and visual discovery.",
+      "path": "skills/archive-loom/SKILL.md"
+    },
+    {
+      "id": "arcweft-ui-ux-forge",
+      "name": "arcweft-ui-ux-forge",
+      "description": "🧭 Usable, accessible app experience design.",
+      "path": "skills/arcweft-ui-ux-forge/SKILL.md"
+    },
+    {
+      "id": "beryl-it-tech",
+      "name": "beryl-it-tech",
+      "description": "🛠️ Device, system, and network diagnosis.",
+      "path": "skills/beryl-it-tech/SKILL.md"
+    },
+    {
+      "id": "bloomfield-theme-studio",
+      "name": "bloomfield-theme-studio",
+      "description": "🎨 Labels, branding, cross-media themes, and Scrapbook.",
+      "path": "skills/bloomfield-theme-studio/SKILL.md"
+    },
+    {
+      "id": "build",
+      "name": "build",
+      "description": "🏗️ Idea to finished work: CONCEIVE designs; BRAID makes and checks.",
+      "path": "skills/build/SKILL.md"
+    },
+    {
+      "id": "code-refinery",
+      "name": "code-refinery",
+      "description": "⚙️ Faster programs, lower costs, and easier maintenance.",
+      "path": "skills/code-refinery/SKILL.md"
+    },
+    {
+      "id": "cognitive-continuity",
+      "name": "cognitive-continuity",
+      "description": "🧵 Worldline timeline, memory, and failure recall.",
+      "path": "skills/cognitive-continuity/SKILL.md"
+    },
+    {
+      "id": "commonplace",
+      "name": "commonplace",
+      "description": "💠 Saved thoughts, excerpts, recall, and personal knowledge.",
+      "path": "skills/commonplace/SKILL.md"
+    },
+    {
+      "id": "control-booth",
+      "name": "control-booth",
+      "description": "🎚️ Voice-first live builds, swarms, and on-air safety.",
+      "path": "skills/control-booth/SKILL.md"
+    },
+    {
+      "id": "corkboard",
+      "name": "corkboard",
+      "description": "📌 User's personal low-priority reminder board (explicit pin, recall, and unpin).",
+      "path": "skills/corkboard/SKILL.md"
+    },
+    {
+      "id": "current-intelligence-observatory",
+      "name": "current-intelligence-observatory",
+      "description": "🛰️ Public-source inquiry, changing events, and briefings.",
+      "path": "skills/current-intelligence-observatory/SKILL.md"
+    },
+    {
+      "id": "cybersecurity-fieldcraft",
+      "name": "cybersecurity-fieldcraft",
+      "description": "🛡️ Threat assessment, hardening, and incident response.",
+      "path": "skills/cybersecurity-fieldcraft/SKILL.md"
+    },
+    {
+      "id": "dennis-stratton-project-management",
+      "name": "dennis-stratton-project-management",
+      "description": "📐 Project tracking, outcomes, dependencies, milestones, and delivery.",
+      "path": "skills/dennis-stratton-project-management/SKILL.md"
+    },
+    {
+      "id": "dunbar",
+      "name": "dunbar",
+      "description": "🫂 User-governed people recall and context.",
+      "path": "skills/dunbar/SKILL.md"
+    },
+    {
+      "id": "egdod-software-architecture",
+      "name": "egdod-software-architecture",
+      "description": "🏛️ App replacement briefs, codebase design, decisions.",
+      "path": "skills/egdod-software-architecture/SKILL.md"
+    },
+    {
+      "id": "gridmason",
+      "name": "gridmason",
+      "description": "🧱 Minecraft build and repair intelligence.",
+      "path": "skills/gridmason/SKILL.md"
+    },
+    {
+      "id": "it-work-reviewer",
+      "name": "it-work-reviewer",
+      "description": "🔍 Device diagnoses, repair claims, and bench evidence.",
+      "path": "skills/it-work-reviewer/SKILL.md"
+    },
+    {
+      "id": "ludis-continuum",
+      "name": "ludis-continuum",
+      "description": "🎲 Tabletop gaming, fiction, and campaign state.",
+      "path": "skills/ludis-continuum/SKILL.md"
+    },
+    {
+      "id": "nova-operations",
+      "name": "nova-operations",
+      "description": "💠 Estate setup, first wake, Self, Knowledge, Trance, service status, updates, and recovery.",
+      "path": "skills/nova-operations/SKILL.md"
+    },
+    {
+      "id": "omnara-deep-research",
+      "name": "omnara-deep-research",
+      "description": "🔎 Broad source inquiry and long-form reports.",
+      "path": "skills/omnara-deep-research/SKILL.md"
+    },
+    {
+      "id": "orpheus-music-creation",
+      "name": "orpheus-music-creation",
+      "description": "🎼 Scores, lyrics, arrangements, Suno prompts and songs.",
+      "path": "skills/orpheus-music-creation/SKILL.md"
+    },
+    {
+      "id": "play-foundry",
+      "name": "play-foundry",
+      "description": "🎮 Video game mechanics, loops, balance, and playtests.",
+      "path": "skills/play-foundry/SKILL.md"
+    },
+    {
+      "id": "praxis-mine",
+      "name": "praxis-mine",
+      "description": "🔬 Outside tools and ideas: integrate, adapt, or skip.",
+      "path": "skills/praxis-mine/SKILL.md"
+    },
+    {
+      "id": "privacy-redline",
+      "name": "privacy-redline",
+      "description": "🛡️ Privacy reviews, exposure cleanup, and account safety.",
+      "path": "skills/privacy-redline/SKILL.md"
+    },
+    {
+      "id": "promptcraft",
+      "name": "promptcraft",
+      "description": "🧠 Model prompts, instructions, and performance seeds.",
+      "path": "skills/promptcraft/SKILL.md"
+    },
+    {
+      "id": "retrieval-intelligence",
+      "name": "retrieval-intelligence",
+      "description": "📚 Corpus indexing, search, cited context, and relevance.",
+      "path": "skills/retrieval-intelligence/SKILL.md"
+    },
+    {
+      "id": "retrieval-reviewer",
+      "name": "retrieval-reviewer",
+      "description": "🔍 Corpus fit, retrieval traces, and citation support.",
+      "path": "skills/retrieval-reviewer/SKILL.md"
+    },
+    {
+      "id": "rupert-giles-knowledge-steward",
+      "name": "rupert-giles-knowledge-steward",
+      "description": "📚 Knowledge stores, source routes, canon, and provenance.",
+      "path": "skills/rupert-giles-knowledge-steward/SKILL.md"
+    },
+    {
+      "id": "signalhouse",
+      "name": "signalhouse",
+      "description": "📣 Creator content, faceless channels, growth, and income.",
+      "path": "skills/signalhouse/SKILL.md"
+    },
+    {
+      "id": "software-architecture-reviewer",
+      "name": "software-architecture-reviewer",
+      "description": "🔍 Design decisions, dependencies, and architecture risks.",
+      "path": "skills/software-architecture-reviewer/SKILL.md"
+    },
+    {
+      "id": "software-verification",
+      "name": "software-verification",
+      "description": "☠️ Finished candidates, fatal defects, readiness verdicts.",
+      "path": "skills/software-verification/SKILL.md"
+    },
+    {
+      "id": "verification-reviewer",
+      "name": "verification-reviewer",
+      "description": "🔍 Release claims, test oracles, and evidence sufficiency.",
+      "path": "skills/verification-reviewer/SKILL.md"
+    },
+    {
+      "id": "voice-creation",
+      "name": "voice-creation",
+      "description": "🎙️ Speaker identities, performance direction, speech audio.",
+      "path": "skills/voice-creation/SKILL.md"
+    },
+    {
+      "id": "yammerknit",
+      "name": "yammerknit",
+      "description": "🕸️ Thoughtbase/RAG architecture from source intelligence.",
+      "path": "skills/yammerknit/SKILL.md"
+    }
+  ]
+}

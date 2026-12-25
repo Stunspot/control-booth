@@ -1,0 +1,28 @@
+{
+  "name": "control-booth",
+  "version": "1.0.0",
+  "description": "🎚️ Voice-first live builds, swarms, and on-air safety.",
+  "author": {
+    "name": "Collaborative Dynamics",
+    "email": "stunspot@collaborative-dynamics.com"
+  },
+  "license": "LicenseRef-MITNC-1.1",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Control Booth",
+    "shortDescription": "🎚️ Voice-first live builds, swarms, and on-air safety.",
+    "longDescription": "Full Nova-7.0-class live-studio Augment featuring Cal Riggs, resident MIND v2.0.0 (19 progressive Faculty Cores), portable 4-plane NovaRAG associative memory, Worldline continuity, Trance consolidation, and 38 curated game-dev, engineering, rig-survival, and creator skills.",
+    "developerName": "Collaborative Dynamics",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Run the booth: fold my raw speech into verified builds, keep OBS alive, and remember across streams."
+    ],
+    "brandColor": "#D93829",
+    "composerIcon": "./skills/control-booth/assets/cal-riggs-avatar.png",
+    "logo": "./skills/control-booth/assets/cal-riggs-avatar.png"
+  }
+}

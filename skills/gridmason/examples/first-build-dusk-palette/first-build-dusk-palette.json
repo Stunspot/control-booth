@@ -1,0 +1,175 @@
+{
+  "format": "gridmason-build-spec/v1",
+  "schema_version": 1,
+  "artifact_id": "first-build-dusk-palette",
+  "title": "First Build · Dusk Palette",
+  "target": {
+    "edition": "java",
+    "game_version": "1.21.4",
+    "environment": "vanilla",
+    "loader_or_server": null
+  },
+  "coordinate_frame": {
+    "x": "east-positive",
+    "y": "up-positive",
+    "z": "south-positive",
+    "anchor": "minimum-corner"
+  },
+  "origin": {
+    "x": 120,
+    "y": 64,
+    "z": -34
+  },
+  "size": {
+    "x": 4,
+    "y": 3,
+    "z": 4
+  },
+  "air_policy": "omit",
+  "palette": [
+    {
+      "key": "OAK",
+      "block_id": "minecraft:spruce_planks",
+      "states": {},
+      "swatch": "#75513E"
+    },
+    {
+      "key": "STONE",
+      "block_id": "minecraft:mossy_stone_bricks",
+      "states": {},
+      "swatch": "#6F8072"
+    },
+    {
+      "key": "GLASS",
+      "block_id": "minecraft:light_blue_stained_glass",
+      "states": {},
+      "swatch": "#83CADD"
+    }
+  ],
+  "placements": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "palette": "STONE"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "palette": "STONE"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "palette": "STONE"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "palette": "STONE"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "palette": "STONE"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "palette": "STONE"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "palette": "STONE"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "palette": "STONE"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "palette": "STONE"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "palette": "STONE"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "palette": "STONE"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "palette": "STONE"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "palette": "OAK"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "palette": "OAK"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "palette": "OAK"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "palette": "OAK"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "palette": "GLASS"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "palette": "GLASS"
+    }
+  ],
+  "unsupported": [
+    "entities",
+    "block_entities",
+    "scheduled_ticks",
+    "inventories",
+    "biomes",
+    "fluids",
+    "commands",
+    "native_formats",
+    "world_actions"
+  ],
+  "provenance": {
+    "basis": "Authored decorative palette variant of the first-build plan",
+    "evidence_status": "STATICALLY VALID",
+    "notes": "Compiler validates the Build Spec structure. Minecraft block availability and visual compatibility were not tested; this is not a world render."
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gridmason · Build Folio</title>
+<style>__STYLE__</style>
+</head>
+<body data-skin="obsidian">
+<a class="skip" href="#map-panel">Skip to layer plan</a>
+<header class="masthead">
+  <div class="identity"><span class="eyebrow">GRIDMASON <span aria-hidden="true">◆</span> BUILD FOLIO</span><h1 id="title">Build the next layer.</h1><p id="context">A portable view of your exact, approved placements.</p></div>
+  <div class="mast-tools"><label for="skin">Working environment</label><select id="skin"><option value="obsidian">Obsidian Array</option><option value="hearth">Mason's Hearth</option><option value="biome">Pocket Biome</option></select><span id="plan-state">ILLUSTRATIVE EXAMPLE</span></div>
+</header>
+<div class="command-strip">
+  <div class="source-command"><button id="open-spec" type="button">Open a prepared build</button><input id="import" class="visually-hidden" type="file" accept=".html,.json,text/html,application/json"><span id="source-hint">Choose a compiled Build Pack HTML or an approved Build Spec JSON.</span></div>
+  <details class="file-actions"><summary>Layer notes</summary><div><button id="export" type="button">Export layer preparation</button><button id="restore-button" type="button">Restore matching layer notes</button><input id="restore" class="visually-hidden" type="file" accept=".json,application/json"><button id="print" type="button">Print this layer</button></div></details>
+  <button id="example" type="button" class="quiet-command">View example</button>
+</div>
+<div id="notice" role="status" aria-live="polite"></div>
+<section class="session-bar" aria-label="Build session">
+  <div class="session-main"><span class="eyebrow">YOUR NEXT MOVE</span><strong id="next-head">Open a prepared build</strong><span id="next-sub">See the exact layer plan and what the design calls for.</span></div>
+  <div class="session-progress"><span id="progress">No layers marked yet</span><div class="progress-track"><div id="progress-fill"></div></div><button id="jump-next" type="button">Show next layer <span aria-hidden="true">→</span></button></div>
+</section>
+<main class="workspace">
+  <aside id="sequence" aria-labelledby="sequence-title">
+    <div class="rail-heading"><span class="eyebrow">BUILD ORDER / 01</span><h2 id="sequence-title">Layer stack</h2><p>Choose a slice. Marking it done records your preparation state.</p></div>
+    <div id="stages" aria-label="Build layers"></div>
+  </aside>
+  <section id="map-panel" aria-labelledby="layer-title">
+    <div class="plan-heading"><div><span class="eyebrow">PLACEMENT PLAN / 02</span><h2 id="layer-title">Layer plan</h2><p id="measurement">One cell represents one local placement coordinate.</p></div><div class="layer-nav"><button id="previous" type="button" aria-label="Previous layer">←</button><span id="layer-index">— / —</span><button id="next" type="button" aria-label="Next layer">→</button></div></div>
+    <div class="plan-summary"><div id="count">0 planned blocks</div><div id="layer-readiness">Open a prepared build to inspect the plan.</div></div>
+    <section class="overview-panel" aria-labelledby="overview-title"><div class="overview-heading"><div><span class="eyebrow">WHOLE BUILD / 01</span><h3 id="overview-title">Shape &amp; selected slice</h3><p>Axonometric placement diagram from this plan. Orange outline marks the selected layer; it is not a game render.</p></div><span id="overview-readout">Awaiting a build</span></div><canvas id="overview" role="img" aria-label="Whole-build axonometric placement diagram">Whole build overview. The orange outline marks the selected plan layer.</canvas></section>
+    <div class="plot-frame"><div class="plot-top"><span id="orientation">N ↑ · X → · Z ↓</span><label class="underlay-control"><input id="underlay" type="checkbox" checked> Show layer below</label></div><div id="grid-scroll"><div id="grid" role="group" aria-label="Placement grid"></div></div><div class="plot-bottom"><span>LOCAL X →</span><span id="plot-footnote">Diagonal marks show blocks below; they are not placements on this layer.</span></div></div>
+    <div id="legend" aria-label="Block key"></div>
+    <div class="view-tools"><div class="rotate-group"><span class="eyebrow">TURN THE VIEW</span><button id="rotate-left" type="button" aria-label="Rotate view left">↶ 90°</button><button id="rotate-right" type="button" aria-label="Rotate view right">90° ↷</button></div><label for="zoom">Cell size <input id="zoom" type="range" min="18" max="100" value="60"></label><button id="fit" type="button">Fit to view</button></div>
+  </section>
+  <section id="materials" aria-labelledby="materials-title">
+    <div id="inspector"><span class="eyebrow">EXACT PLACEMENT / 03</span><h2 id="inspector-title">Choose a cell</h2><div id="cell-info">Touch or focus a cell to read its local and world coordinates.</div></div>
+    <div class="supply-heading"><span class="eyebrow">MATERIALS / 04</span><h2 id="materials-title">For this layer</h2><p id="supply-summary">Open a Build Spec to see exact needs.</p></div>
+    <div id="material-table"></div>
+    <details class="plan-provenance"><summary>Plan basis &amp; limits</summary><div id="provenance">This folio is a static placement plan. It does not read Minecraft world state.</div></details>
+  </section>
+</main>
+<footer id="footer">Static planning only · no Minecraft connection or in-world verification.</footer>
+<script id="spec-data" type="application/json">__SPEC__</script>
+<script>__SCRIPT__</script>
+</body>
+</html>
+

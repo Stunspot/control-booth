@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "label": "illustrative incumbent",
+    "currency": "USD",
+    "scope": {
+      "workload": "illustrative fixed request mix A",
+      "accepted_unit": "one completed request meeting the quality floor",
+      "period": "illustrative one-month cohort",
+      "boundary": "all recurring operating charges including failed attempts and retries"
+    },
+    "quality_floor": {"definition": "illustrative acceptance suite v1", "status": "met"},
+    "recurring_cost": {"total": 150, "complete": true, "includes_failures_and_retries": true, "unknown_components": []},
+    "attempted": 1100,
+    "accepted": 1000
+  },
+  "candidate": {
+    "label": "illustrative candidate",
+    "currency": "USD",
+    "scope": {
+      "workload": "illustrative fixed request mix A",
+      "accepted_unit": "one completed request meeting the quality floor",
+      "period": "illustrative one-month cohort",
+      "boundary": "all recurring operating charges including failed attempts and retries"
+    },
+    "quality_floor": {"definition": "illustrative acceptance suite v1", "status": "met"},
+    "recurring_cost": {"total": 100, "complete": true, "includes_failures_and_retries": true, "unknown_components": []},
+    "attempted": 1250,
+    "accepted": 1000
+  },
+  "one_time_cost": {"currency": "USD", "optimization": 120, "integration": 80},
+  "future_accepted_volume": 10000
+}

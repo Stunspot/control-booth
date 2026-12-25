@@ -1,0 +1,18 @@
+{
+  "name": "answerlayer",
+  "product_name": "AnswerLayer — Operational Reality Patching for Decision Systems",
+  "version": "0.5.2",
+  "description": "Trace new evidence to warranted changes in relied-on guidance, confidence and practical action.",
+  "entrypoint": "SKILL.md",
+  "hosts": [
+    "codex",
+    "claude"
+  ],
+  "runtime": {
+    "python": ">=3.10",
+    "dependencies": []
+  },
+  "publication": "manual_only",
+  "license": "Proprietary",
+  "native_format": "answerlayer/reality-ledger/v2"
+}

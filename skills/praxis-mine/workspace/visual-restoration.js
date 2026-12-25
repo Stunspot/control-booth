@@ -1,0 +1,2 @@
+"use strict";
+(()=>{const key="praxis-mine.environment.v1",select=document.getElementById("appearance"),valid=new Set(["blackglass","snapframe"]);let value="blackglass";try{const saved=localStorage.getItem(key);if(valid.has(saved))value=saved}catch(_){}document.body.dataset.skin=value;select.value=value;select.addEventListener("change",()=>{value=valid.has(select.value)?select.value:"blackglass";document.body.dataset.skin=value;try{localStorage.setItem(key,value)}catch(_){}})})();

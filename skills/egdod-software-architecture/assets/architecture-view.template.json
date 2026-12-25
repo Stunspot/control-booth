@@ -1,0 +1,12 @@
+{
+  "format": "cd-architecture-view/v1",
+  "view_id": "VIEW-replace",
+  "title": "Replace with the decision-relevant title",
+  "view_type": "topology",
+  "theme": "dark",
+  "purpose": {"audience": "Replace with the reader", "decision": "Replace with the decision", "concerns": ["responsibility boundary"]},
+  "source": {"case_id": "ARC-replace", "case_digest": "REPLACE_WITH_64_HEX_SHA256_OF_ARCHITECTURE_CASE", "case_artifact": "path/to/architecture-case.json"},
+  "nodes": [{"id": "responsibility-a", "label": "Responsibility A", "role": "module", "evidence_state": "proposed", "rank": 0, "lane": 0, "summary": "Replace with what this responsibility owns or contributes.", "source_refs": ["architecture-case.json#modules"]}],
+  "edges": [],
+  "boundaries": []
+}

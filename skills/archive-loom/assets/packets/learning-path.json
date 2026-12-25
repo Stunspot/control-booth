@@ -1,0 +1,53 @@
+{
+  "kind": "learning-path",
+  "title": "Learn to inspect workflow exceptions",
+  "body": "Use these synthetic passages to practise distinguishing an operating default, a justified exception and a change of objective. First identify the unfinished commitment; then identify the triggering condition and displaced work; finally compare success criteria. This short path teaches an analytical habit, not a validated management intervention. The source IDs and exact moment ranges are retained in the steps.",
+  "source_ids": [
+    "s-9fae05b0cd7ba047f81c6718",
+    "s-cb9fdccffd854cc1dc5c3783"
+  ],
+  "concept_ids": [
+    "example-visible-commitments",
+    "example-recorded-exception",
+    "example-urgent-slot",
+    "example-outcome-choice"
+  ],
+  "steps": [
+    {
+      "title": "Distinguish starts from completed outcomes",
+      "explanation": "Read s-9fae05b0cd7ba047f81c6718 at 00:00–00:24. Name the difference between activity and output. Practice: suggest one question that would expose unfinished commitments. Check: your question asks about completion as well as starts.",
+      "source_ids": [
+        "s-9fae05b0cd7ba047f81c6718"
+      ],
+      "concept_ids": [
+        "example-visible-commitments"
+      ]
+    },
+    {
+      "title": "Specify an exception and its cost",
+      "explanation": "Compare s-9fae05b0cd7ba047f81c6718 at 00:24–00:32 with s-cb9fdccffd854cc1dc5c3783 at 00:00–00:16. State the different triggers and what remains visible. Check: you distinguish blocked work from urgent work.",
+      "source_ids": [
+        "s-9fae05b0cd7ba047f81c6718",
+        "s-cb9fdccffd854cc1dc5c3783"
+      ],
+      "concept_ids": [
+        "example-recorded-exception",
+        "example-urgent-slot"
+      ]
+    },
+    {
+      "title": "Check transfer conditions",
+      "explanation": "Read s-cb9fdccffd854cc1dc5c3783 at 00:24–00:40. Explain why restoration time changes the evaluation. Check: your transfer statement includes a boundary rather than claiming the two policies are interchangeable.",
+      "source_ids": [
+        "s-cb9fdccffd854cc1dc5c3783"
+      ],
+      "concept_ids": [
+        "example-outcome-choice"
+      ]
+    }
+  ],
+  "source_hashes": {
+    "s-9fae05b0cd7ba047f81c6718": "d5159e973369df7e9f66c897c696238a033036d208c4af2c0c10af479674a132",
+    "s-cb9fdccffd854cc1dc5c3783": "d52af288b7b389914094e21f0199c051311488463580d8a0a2d02ca31c61c8c8"
+  }
+}

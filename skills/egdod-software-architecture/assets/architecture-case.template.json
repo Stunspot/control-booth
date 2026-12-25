@@ -1,0 +1,47 @@
+{
+  "format": "cd-architecture-case/v1",
+  "case_id": "ARC-replace",
+  "title": "Replace with the architecture case title",
+  "updated_at": "UNSET",
+  "phase": "framing",
+  "status": "provisional",
+  "authority": {
+    "decision_owner": null,
+    "implementation_authorized": false,
+    "authorized_scope": null
+  },
+  "world_change": "Replace with the observable outcome the system must enable.",
+  "scope": [],
+  "non_scope": [],
+  "drivers": [],
+  "stakeholders": [],
+  "quality_scenarios": [],
+  "assumptions": [],
+  "modules": [],
+  "interfaces": [],
+  "state_owners": [],
+  "decisions": [],
+  "risks": [],
+  "evidence": [],
+  "intent_items": [],
+  "traceability": {
+    "ledger_artifact": null,
+    "case_revision": null,
+    "consistency_state": "not-assessed",
+    "open_finding_ids": []
+  },
+  "convergence": {
+    "implementation_revision": null,
+    "assessment_state": "not-assessed",
+    "open_gap_ids": [],
+    "repair_packet_ids": []
+  },
+  "artifacts": [],
+  "views": [],
+  "blockers": [],
+  "next_action": {
+    "action": "Frame the case and identify the top architecture-significant risks.",
+    "owner": null,
+    "advance_when": "Scope, authority, drivers, and the first quality scenarios are explicit."
+  }
+}

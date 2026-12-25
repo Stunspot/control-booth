@@ -1,0 +1,186 @@
+{
+  "campaign_id": "campaign-kindly-cellar-companion-example",
+  "author": "Ludis · fictional courtesy situation",
+  "scope": "Proposed GM aids; source-linked choices, never automatic outcomes.",
+  "scenes": {
+    "scene-river-door": {
+      "cards": [
+        {
+          "question": "They hesitate. What can I make clearer?",
+          "title": "Put a usable route in view",
+          "text": "Rem can name the trapped beam; the rope and gatepost are visible. Offer those facts before a roll. Let the group choose a different workable approach.",
+          "sources": [
+            {
+              "path": "tollhouse-situation.md",
+              "heading": "The river door",
+              "sha256": "8d5607b3ac6e7246c490391f5e7daf4518888d2b7d0292ea29309d27213d1510",
+              "quote": "A rope coil hangs beside the door; the intact yard gatepost can bear a line."
+            }
+          ],
+          "targets": []
+        },
+        {
+          "question": "They ask Mara for help. What can she offer?",
+          "title": "A route and a fair hearing",
+          "text": "Mara offers the maintenance stair and brass clasp if they hear her explanation before surrendering the page. They can refuse and still follow other clues.",
+          "sources": [
+            {
+              "path": "tollhouse-situation.md",
+              "heading": "Mara at the door",
+              "sha256": "8d5607b3ac6e7246c490391f5e7daf4518888d2b7d0292ea29309d27213d1510",
+              "quote": "She does not demand that they destroy it."
+            }
+          ],
+          "targets": [
+            {
+              "id": "scene-mara-door",
+              "label": "Hear Mara out"
+            },
+            {
+              "id": "npc-mara-venn",
+              "label": "Read Mara’s original portrayal"
+            }
+          ]
+        },
+        {
+          "question": "They follow the tracks. Where can that lead?",
+          "title": "A dry route and a recoverable clue",
+          "text": "The shelf, ribbon and dry book outline give separate ways forward. A missed roll cannot remove the only route.",
+          "sources": [
+            {
+              "path": "tollhouse-situation.md",
+              "heading": "The records room",
+              "sha256": "8d5607b3ac6e7246c490391f5e7daf4518888d2b7d0292ea29309d27213d1510",
+              "quote": "Do not hide the only route behind a successful check."
+            }
+          ],
+          "targets": [
+            {
+              "id": "scene-records-room",
+              "label": "Follow the muddy tracks"
+            }
+          ]
+        },
+        {
+          "question": "When should the flood get worse?",
+          "title": "Telegraph before changing the danger",
+          "text": "Advance only when the fiction warrants it: threshold, loose railing, unsafe stair. Reading, discussion and panel navigation never advance anything automatically.",
+          "sources": [
+            {
+              "path": "tollhouse-situation.md",
+              "heading": "Read the rising water",
+              "sha256": "8d5607b3ac6e7246c490391f5e7daf4518888d2b7d0292ea29309d27213d1510",
+              "quote": "There is no timer in the companion; opening a panel, asking a question, or taking time to understand the situation never advances the flood."
+            }
+          ],
+          "targets": []
+        },
+        {
+          "question": "They want to leave. Does that break the situation?",
+          "title": "Let refusal have a believable consequence",
+          "text": "They can call for help or leave. The proposed aftermath lets other ferrymen rescue Rem while the page washes downstream. Adapt or stop before harm that violates table boundaries.",
+          "sources": [
+            {
+              "path": "tollhouse-situation.md",
+              "heading": "Read the rising water",
+              "sha256": "8d5607b3ac6e7246c490391f5e7daf4518888d2b7d0292ea29309d27213d1510",
+              "quote": "That is a possible consequence of abandonment, not a penalty for refusing the offered adventure."
+            }
+          ],
+          "targets": []
+        }
+      ]
+    },
+    "scene-records-room": {
+      "cards": [
+        {
+          "question": "The page gets wet. Is the mystery over?",
+          "title": "Keep what can still be learned",
+          "text": "The remaining date and refugee-crossing entry point toward Mara and Rem. Lost names limit the evidence; they do not erase every way to understand it.",
+          "sources": [
+            {
+              "path": "tollhouse-situation.md",
+              "heading": "The records room",
+              "sha256": "8d5607b3ac6e7246c490391f5e7daf4518888d2b7d0292ea29309d27213d1510",
+              "quote": "Mara and Rem can still provide the missing context."
+            }
+          ],
+          "targets": []
+        },
+        {
+          "question": "They recover it. What happens next?",
+          "title": "A choice about the truth",
+          "text": "Return it, seek a hearing, expose the alteration or follow another proposal. Safe river passage and the midnight visitor are possible future openings; no branch is mandatory.",
+          "sources": [
+            {
+              "path": "tollhouse-situation.md",
+              "heading": "After the rescue",
+              "sha256": "8d5607b3ac6e7246c490391f5e7daf4518888d2b7d0292ea29309d27213d1510",
+              "quote": "These are possible future invitations, not required next scenes."
+            }
+          ],
+          "targets": [
+            {
+              "id": "scene-mara-door",
+              "label": "Discuss it with Mara"
+            },
+            {
+              "id": "scene-river-door",
+              "label": "Return to the river door"
+            }
+          ]
+        }
+      ]
+    },
+    "scene-mara-door": {
+      "cards": [
+        {
+          "question": "They ask Mara for help. What can she offer?",
+          "title": "A route and a fair hearing",
+          "text": "Mara offers the maintenance stair and brass clasp if they hear her explanation before surrendering the page. They can refuse and still follow other clues.",
+          "sources": [
+            {
+              "path": "tollhouse-situation.md",
+              "heading": "Mara at the door",
+              "sha256": "8d5607b3ac6e7246c490391f5e7daf4518888d2b7d0292ea29309d27213d1510",
+              "quote": "She does not demand that they destroy it."
+            }
+          ],
+          "targets": [
+            {
+              "id": "scene-mara-door",
+              "label": "Hear Mara out"
+            },
+            {
+              "id": "npc-mara-venn",
+              "label": "Read Mara’s original portrayal"
+            }
+          ]
+        },
+        {
+          "question": "They recover it. What happens next?",
+          "title": "A choice about the truth",
+          "text": "Return it, seek a hearing, expose the alteration or follow another proposal. Safe river passage and the midnight visitor are possible future openings; no branch is mandatory.",
+          "sources": [
+            {
+              "path": "tollhouse-situation.md",
+              "heading": "After the rescue",
+              "sha256": "8d5607b3ac6e7246c490391f5e7daf4518888d2b7d0292ea29309d27213d1510",
+              "quote": "These are possible future invitations, not required next scenes."
+            }
+          ],
+          "targets": [
+            {
+              "id": "scene-mara-door",
+              "label": "Discuss it with Mara"
+            },
+            {
+              "id": "scene-river-door",
+              "label": "Return to the river door"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

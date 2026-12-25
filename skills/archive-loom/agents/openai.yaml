@@ -1,0 +1,4 @@
+interface:
+  display_name: "archive-loom"
+  short_description: "🧵 Videos, transcripts, connected notes, and visual discovery."
+  default_prompt: "Use $archive-loom to bring this recorded material into my vault and help me explore, connect, and use it."

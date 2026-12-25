@@ -1,0 +1,9 @@
+interface:
+  display_name: "EGDOD Software Design & Architecture"
+  short_description: "🏛️ App replacement briefs, codebase design, decisions."
+  default_prompt: "Use $egdod-software-architecture to design this system, or research a named app and design its replacement; carry an authorized build into coding."
+  icon_small: "./assets/egdod-icon-400.png"
+  icon_large: "./assets/egdod-icon-1024.png"
+  brand_color: "#B87333"
+policy:
+  allow_implicit_invocation: true

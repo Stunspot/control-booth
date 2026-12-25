@@ -1,0 +1,29 @@
+{
+  "format": "voice-creation-job/v1",
+  "title": "Original narrator audition",
+  "backend": {
+    "name": "voxcpm2-native",
+    "executable": "REPLACE_WITH_ABSOLUTE_AUDIOCPP_CLI_PATH",
+    "model": "REPLACE_WITH_ABSOLUTE_VOXCPM2_AUDIOCPP_GGUF_PATH",
+    "model_revision": "77af7ee6a8223df27baa2a952aebe142a8a4a929",
+    "device": "cpu"
+  },
+  "voice": {
+    "mode": "design",
+    "description": "An adult fictional narrator with a medium-low register, lightly textured resonance, clear consonants and an unhurried conversational delivery"
+  },
+  "settings": {
+    "seed": 42,
+    "timeout_seconds": 600,
+    "controls": {}
+  },
+  "output_dir": "audition-audio",
+  "segments": [
+    {
+      "id": "line-0001",
+      "text": "The station is quiet now. Leave the lamp on; someone may still be finding their way home.",
+      "direction": "Warm and attentive, speaking to one listener without theatrical emphasis"
+    }
+  ],
+  "pronunciations": {}
+}

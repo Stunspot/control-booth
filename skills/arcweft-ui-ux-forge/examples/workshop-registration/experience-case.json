@@ -1,0 +1,1251 @@
+{
+  "schema_version": "cd-experience-case/v1",
+  "case_id": "workshop-registration-proof",
+  "title": "Synthetic workshop registration proof case",
+  "entry_mode": "prototype_creation",
+  "scope": {
+    "dominant_journey": "A community member selects one synthetic workshop, enters minimum synthetic details, registers or joins a waitlist, recovers from interruption, and cancels without staff intervention.",
+    "in_scope": [
+      "Browser-local time plus UTC reference",
+      "Available, full, waitlist, and expired session states",
+      "Minimum synthetic contact entry",
+      "Optional accommodation request with privacy boundary",
+      "Optional default-off reminder",
+      "Validation, interruption, recovery, confirmation, and cancellation",
+      "Narrow, wide, and reduced-motion presentation",
+      "Dependency-free local HTML, CSS, and JavaScript proof"
+    ],
+    "out_of_scope": [
+      "Real users or personal data",
+      "Backend, network, accounts, email, reminders, queues, capacity, identity, or authorization",
+      "Production security, privacy operations, analytics, deployment, or monitoring",
+      "Target-browser and device coverage beyond accepted local Chrome headless",
+      "Participant, keyboard-only, or assistive-technology evaluation",
+      "Legal or accessibility conformance"
+    ],
+    "non_goals": [
+      "Prove usability, comprehension, preference, or user value",
+      "Claim production readiness or compliance",
+      "Establish real policy for registration, waitlists, accommodation, reminders, or cancellation",
+      "Measure conversion, attendance, no-show, satisfaction, or business outcomes"
+    ]
+  },
+  "fidelity": {
+    "level": "interactive_prototype",
+    "claim": "A dependency-free local interactive prototype was executed and rendered in Chrome 151.0.7922.139 headless at tested narrow and wide layouts; its named scripted states and computed styles passed the bounded self-test.",
+    "executed": true,
+    "rendered": true,
+    "evidence_ids": [
+      "ev.chrome-narrow",
+      "ev.chrome-wide",
+      "ev.reduced-motion",
+      "ev.visual"
+    ],
+    "limitations": [
+      "Screenshots cover two entry viewports, not every state or full-page lower section.",
+      "Scripted DOM and computed-style checks are not participant, keyboard-only, or assistive-technology evidence.",
+      "No accepted runtime evidence exists outside local Chrome headless.",
+      "No backend, real data, deployment, production operation, or outcome exists.",
+      "The current bundled artifact index was reconciled on 2026-10-07 after four stale hashes were found. Historical browser observations retain their original cutoff; the new hash check alone does not renew them."
+    ]
+  },
+  "authority": {
+    "status": "human_review_required",
+    "owner": "Prompter Tier product owner",
+    "external_actions_authorized": false,
+    "publication_status": "not_authorized",
+    "approved_actions": [
+      "Create a fully synthetic local proof under the bounded example directory.",
+      "Run local static, arithmetic, Chrome-headless, visual, schema, and artifact-integrity checks.",
+      "Record proposed decisions, risks, and evidence limits."
+    ]
+  },
+  "data_handling": {
+    "classification": "synthetic",
+    "contains_personal_data": false,
+    "participant_consent_status": "not_applicable",
+    "rights_status": "not_applicable",
+    "notes": [
+      "The artifact and accepted runs use only synthetic identifiers and values.",
+      "The form is explicitly marked synthetic-only and makes no network request.",
+      "Same-tab draft values use sessionStorage and clear on explicit draft clear or confirmed cancellation.",
+      "A real product requires authorized data purpose, minimization, storage, access, security, retention, and deletion design."
+    ]
+  },
+  "evidence": [
+    {
+      "id": "ev.brief",
+      "claim": "The synthetic brief requests mobile-friendly workshop registration with time zones, capacity, waitlist, accommodations, reminders, and self-service cancellation.",
+      "label": "reported",
+      "source": "supplied-brief.md",
+      "as_of": "2026-08-14",
+      "consequence": "Defines the bounded journey; it does not establish real product facts.",
+      "notes": [
+        "Fully synthetic input."
+      ]
+    },
+    {
+      "id": "ev.conflict",
+      "claim": "One synthetic preference favors phone collection and default reminders while another favors minimum data and opt-in reminders.",
+      "label": "reported",
+      "source": "supplied-brief.md",
+      "as_of": "2026-08-14",
+      "consequence": "Requires an ethical data-minimization and consent decision.",
+      "notes": [
+        "No real stakeholder was interviewed."
+      ]
+    },
+    {
+      "id": "ev.actor",
+      "claim": "A community member can complete this bounded journey in a modern responsive browser.",
+      "label": "assumed",
+      "source": "experience-contract.md",
+      "as_of": "2026-08-14",
+      "consequence": "Supports a portable browser prototype but requires later target-user and environment evidence.",
+      "notes": [
+        "No participant evidence."
+      ]
+    },
+    {
+      "id": "ev.local-time",
+      "claim": "Browser-local time plus visible UTC can reduce time-zone ambiguity without inferring location.",
+      "label": "inferred",
+      "source": "journey-state-model.md",
+      "as_of": "2026-08-14",
+      "consequence": "Drives dual time display and device-zone labeling.",
+      "notes": [
+        "Comprehension remains untested with participants."
+      ]
+    },
+    {
+      "id": "ev.single-form",
+      "claim": "One progressive form is the smallest complete structure for this proof.",
+      "label": "inferred",
+      "source": "options-and-decision.md",
+      "as_of": "2026-08-14",
+      "consequence": "Avoids unnecessary step state while preserving required behavior.",
+      "notes": [
+        "Preference and task performance remain untested."
+      ]
+    },
+    {
+      "id": "ev.html-static",
+      "claim": "The bounded HTML inspector returned valid with zero errors and zero warnings and resolved both local references.",
+      "label": "observed",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14T15:19:52-05:00",
+      "consequence": "Supports bounded static structure and local-reference integrity only.",
+      "notes": [
+        "No JavaScript, rendered, accessibility, or usability claim."
+      ]
+    },
+    {
+      "id": "ev.js-syntax",
+      "claim": "Node v25.2.0 accepted app.js with --check and exit code 0.",
+      "label": "observed",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14T15:19:52-05:00",
+      "consequence": "Supports JavaScript parse validity only.",
+      "notes": [
+        "No DOM or behavior claim."
+      ]
+    },
+    {
+      "id": "ev.contrast",
+      "claim": "Bounded sRGB arithmetic returned 10.40785, 15.812007, and 8.473118 for the three tested foreground/background pairs; each met 4.5.",
+      "label": "observed",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14T15:19:52-05:00",
+      "consequence": "Supports exact arithmetic for the tested color pairs only.",
+      "notes": [
+        "No rendered or conformance claim."
+      ]
+    },
+    {
+      "id": "ev.chrome-narrow",
+      "claim": "Chrome 151.0.7922.139 headless passed 12 of 12 synthetic checks at innerWidth 526 with one computed session column.",
+      "label": "observed",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14T15:19:52-05:00",
+      "consequence": "Supports named local state transitions and the narrow responsive rule in that environment.",
+      "notes": [
+        "Not participant, keyboard-only, assistive-technology, or browser-coverage evidence."
+      ]
+    },
+    {
+      "id": "ev.chrome-wide",
+      "claim": "Chrome 151.0.7922.139 headless passed 12 of 12 synthetic checks at innerWidth 1254 with three computed session columns.",
+      "label": "observed",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14T15:19:52-05:00",
+      "consequence": "Supports named local state transitions and the wide responsive rule in that environment.",
+      "notes": [
+        "Not participant, keyboard-only, assistive-technology, or browser-coverage evidence."
+      ]
+    },
+    {
+      "id": "ev.reduced-motion",
+      "claim": "The host reported reduced motion and Chrome computed transitionDuration 0s during both accepted self-test runs.",
+      "label": "observed",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14T15:19:52-05:00",
+      "consequence": "Supports the tested reduced-motion CSS effect in that environment.",
+      "notes": [
+        "No motion-sensitivity outcome claim."
+      ]
+    },
+    {
+      "id": "ev.visual",
+      "claim": "Direct inspection of narrow-entry.png and wide-entry.png found legible boundary and time context, differentiated states, stable grouping, and no visible horizontal overflow in captured regions.",
+      "label": "observed",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14T15:19:52-05:00",
+      "consequence": "Supports only the two captured entry states.",
+      "notes": [
+        "Not comprehensive visual, accessibility, or device evidence."
+      ]
+    },
+    {
+      "id": "ev.edge-gap",
+      "claim": "The local Edge headless launcher detached without returning DOM evidence; isolated temporary processes and profiles were removed.",
+      "label": "observed",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14T15:19:52-05:00",
+      "consequence": "Prevents any Edge or cross-browser claim.",
+      "notes": [
+        "Chrome is the single accepted runtime oracle."
+      ]
+    },
+    {
+      "id": "ev.case-validation",
+      "claim": "The repository validator returned valid with zero errors and zero warnings and verified 15 declared local artifact hashes.",
+      "label": "observed",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14T15:27:25-05:00",
+      "consequence": "Supports current schema structure and declared local artifact integrity only.",
+      "notes": [
+        "No source-truth, usability, accessibility-conformance, browser-coverage, implementation-quality, security, publication, or outcome claim."
+      ]
+    },
+    {
+      "id": "ev.participants",
+      "claim": "No representative participant used the prototype.",
+      "label": "unknown",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14",
+      "consequence": "Withhold usability and comprehension claims.",
+      "notes": [
+        "Participant research remains future work."
+      ]
+    },
+    {
+      "id": "ev.assistive-tech",
+      "claim": "No screen reader, voice control, magnifier, switch, or other assistive technology was exercised.",
+      "label": "unknown",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14",
+      "consequence": "Withhold assistive-technology and accessibility-conformance claims.",
+      "notes": [
+        "Programmatic focus is not assistive-technology evidence."
+      ]
+    },
+    {
+      "id": "ev.cross-browser",
+      "claim": "No accepted runtime evidence exists outside local Chrome headless.",
+      "label": "unknown",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14",
+      "consequence": "Withhold cross-browser and device-support claims.",
+      "notes": [
+        "The Edge attempt yielded no accepted evidence."
+      ]
+    },
+    {
+      "id": "ev.production",
+      "claim": "No backend, delivery, account, capacity, cancellation authorization, security, privacy operation, deployment, or production monitoring exists.",
+      "label": "unknown",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14",
+      "consequence": "Withhold production, security, privacy, delivery, and integrity claims.",
+      "notes": [
+        "The prototype is local and synthetic."
+      ]
+    },
+    {
+      "id": "ev.outcomes",
+      "claim": "No user or business outcome was measured.",
+      "label": "unknown",
+      "source": "evaluation-record.md",
+      "as_of": "2026-08-14",
+      "consequence": "Withhold no-show, conversion, attendance, satisfaction, and value claims.",
+      "notes": [
+        "Artifact acceptance is not outcome evidence."
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "artifact.brief",
+      "kind": "other",
+      "title": "Synthetic supplied brief",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "supplied-brief.md",
+      "evidence_ids": [
+        "ev.brief",
+        "ev.conflict"
+      ],
+      "sha256": "c8d5a97c2696e8b8f57afb5eddd7056583b4dea4246a80c421a387bebcaae242"
+    },
+    {
+      "id": "artifact.contract",
+      "kind": "experience_contract",
+      "title": "Experience contract",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "experience-contract.md",
+      "evidence_ids": [
+        "ev.actor",
+        "ev.brief"
+      ],
+      "sha256": "72dc058616dc6c693c9f3a8c3a6df832984b808a7ad54c55c47c26fda3b57304"
+    },
+    {
+      "id": "artifact.ledger",
+      "kind": "evidence_assumptions",
+      "title": "Evidence and assumptions ledger",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "evidence-assumptions.csv",
+      "evidence_ids": [
+        "ev.brief",
+        "ev.html-static",
+        "ev.chrome-narrow",
+        "ev.chrome-wide",
+        "ev.visual",
+        "ev.case-validation"
+      ],
+      "sha256": "2737b2c649fa141d82b0fd533e52c357866e458f0bc9a869751c2ad023e1fcf0"
+    },
+    {
+      "id": "artifact.journey",
+      "kind": "journey_state_model",
+      "title": "Journey and state model",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "journey-state-model.md",
+      "evidence_ids": [
+        "ev.local-time",
+        "ev.actor"
+      ],
+      "sha256": "ac3aa71db0eb24d9d6b15bf760368a5334065eb9c7ec6f36494b6af53de6116e"
+    },
+    {
+      "id": "artifact.options",
+      "kind": "options_decision",
+      "title": "Options and decision record",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "options-and-decision.md",
+      "evidence_ids": [
+        "ev.single-form",
+        "ev.conflict"
+      ],
+      "sha256": "1284cc84e069e581603b29d501c1a06a6bae3dc76fff22f6687bba2bb6832791"
+    },
+    {
+      "id": "artifact.interaction",
+      "kind": "interaction_spec",
+      "title": "Interaction specification",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "interaction-spec.md",
+      "evidence_ids": [
+        "ev.local-time",
+        "ev.actor"
+      ],
+      "sha256": "690f6804517188fe14c8d9ffa73711d3b1905b5f153e7a0f4637a9b2c64bc181"
+    },
+    {
+      "id": "artifact.prototype-html",
+      "kind": "prototype",
+      "title": "Operable prototype entry",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "prototype/index.html",
+      "evidence_ids": [
+        "ev.html-static",
+        "ev.chrome-narrow",
+        "ev.chrome-wide",
+        "ev.visual"
+      ],
+      "sha256": "25d14b415dd57013550096f2d3ffa07d6f318f1eadcdac663697e5fcbdf0215d"
+    },
+    {
+      "id": "artifact.prototype-css",
+      "kind": "other",
+      "title": "Prototype style system",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "prototype/styles.css",
+      "evidence_ids": [
+        "ev.contrast",
+        "ev.reduced-motion",
+        "ev.visual"
+      ],
+      "sha256": "64ff1b0f292dfbe38767eec4fd3835b5bd437b84eb0a952c5d809d997c188d58"
+    },
+    {
+      "id": "artifact.prototype-js",
+      "kind": "other",
+      "title": "Prototype interaction logic",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "prototype/app.js",
+      "evidence_ids": [
+        "ev.js-syntax",
+        "ev.chrome-narrow",
+        "ev.chrome-wide",
+        "ev.reduced-motion"
+      ],
+      "sha256": "380b57b987c3c6154f69b13043cc319b4811558e131d3257542afaf9ba27fe75"
+    },
+    {
+      "id": "artifact.evaluation",
+      "kind": "evaluation_record",
+      "title": "Evaluation record",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "evaluation-record.md",
+      "evidence_ids": [
+        "ev.html-static",
+        "ev.js-syntax",
+        "ev.contrast",
+        "ev.chrome-narrow",
+        "ev.chrome-wide",
+        "ev.reduced-motion",
+        "ev.visual",
+        "ev.edge-gap",
+        "ev.case-validation"
+      ],
+      "sha256": "93f10f6630b6c22046d3cd52d1a3cc9b63c658ca96670aab4b1e9bbbf1833e79"
+    },
+    {
+      "id": "artifact.risks",
+      "kind": "decision_risk_log",
+      "title": "Decision and risk log",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "decision-risk-log.md",
+      "evidence_ids": [
+        "ev.conflict",
+        "ev.production",
+        "ev.cross-browser"
+      ],
+      "sha256": "fddeeaad21174c1bf9d0fde93d1612e039952da5191ddba0906292c616de03db"
+    },
+    {
+      "id": "artifact.handoff",
+      "kind": "handoff_acceptance",
+      "title": "Handoff and acceptance",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "handoff-acceptance.md",
+      "evidence_ids": [
+        "ev.chrome-narrow",
+        "ev.chrome-wide",
+        "ev.case-validation"
+      ],
+      "sha256": "639a0517ce1e8eb4c399407c337500f1707eefd891ea809f8d3aba24b0a7adce"
+    },
+    {
+      "id": "artifact.expected",
+      "kind": "other",
+      "title": "Expected results",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "EXPECTED-RESULTS.md",
+      "evidence_ids": [
+        "ev.brief",
+        "ev.outcomes"
+      ],
+      "sha256": "5dd27865d3fd4c008f8a46e3990f44a636d33449d19e3bcf6db90331d5b4620e"
+    },
+    {
+      "id": "artifact.screenshot-narrow",
+      "kind": "other",
+      "title": "Narrow entry screenshot",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "prototype/evidence/narrow-entry.png",
+      "evidence_ids": [
+        "ev.visual",
+        "ev.chrome-narrow"
+      ],
+      "sha256": "10ce0860cdd2e0897d458a0f2c47d286ef3a8e720364f8d3228dddcd71c023f0"
+    },
+    {
+      "id": "artifact.screenshot-wide",
+      "kind": "other",
+      "title": "Wide entry screenshot",
+      "status": "reviewed",
+      "locator_type": "local_path",
+      "locator": "prototype/evidence/wide-entry.png",
+      "evidence_ids": [
+        "ev.visual",
+        "ev.chrome-wide"
+      ],
+      "sha256": "6151bfc5369a90570f4e218120690cdb3f007151c14f47d3bb4124018913d729"
+    }
+  ],
+  "state_inventory": [
+    {
+      "id": "state.entry",
+      "name": "Entry and local-time context",
+      "category": "critical",
+      "actor": "Synthetic attendee",
+      "trigger": "Load the prototype",
+      "expected_behavior": "Show the synthetic boundary, resolved device time zone, and UTC reference.",
+      "recovery": "Select a session.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.available",
+      "name": "Available session selected",
+      "category": "critical",
+      "actor": "Synthetic attendee",
+      "trigger": "Select Designing Trustworthy Forms",
+      "expected_behavior": "Mark the available session, disclose four synthetic seats, and set the action to Register.",
+      "recovery": "Continue or choose another session.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.full",
+      "name": "Full session selected",
+      "category": "alternate",
+      "actor": "Synthetic attendee",
+      "trigger": "Select State Maps That Survive Reality",
+      "expected_behavior": "Mark the full session, disclose waitlist availability, and set the action to Join waitlist.",
+      "recovery": "Continue or choose the available session.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.expired",
+      "name": "Expired session inspected",
+      "category": "error",
+      "actor": "Synthetic attendee",
+      "trigger": "Activate Why registration is closed",
+      "expected_behavior": "Focus a status notice explaining that the session ended and another session is required.",
+      "recovery": "Choose an available or full session.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.contact",
+      "name": "Contact details entered",
+      "category": "critical",
+      "actor": "Synthetic attendee",
+      "trigger": "Enter synthetic name or email",
+      "expected_behavior": "Preserve values and defer validation until submission.",
+      "recovery": "Correct in place if invalid.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.accommodation",
+      "name": "Access request revealed",
+      "category": "alternate",
+      "actor": "Synthetic attendee",
+      "trigger": "Select the accommodation option",
+      "expected_behavior": "Reveal an optional functional-need field and privacy boundary; require text only while selected.",
+      "recovery": "Uncheck the option or enter a minimal request.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.reminder",
+      "name": "Reminder choice",
+      "category": "permission",
+      "actor": "Synthetic attendee",
+      "trigger": "Toggle the optional reminder",
+      "expected_behavior": "Preserve explicit opt-in and keep the default unchecked.",
+      "recovery": "Toggle without changing eligibility.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.validation",
+      "name": "Validation error",
+      "category": "error",
+      "actor": "Synthetic attendee",
+      "trigger": "Submit missing or invalid required fields",
+      "expected_behavior": "Focus the linked error summary, mark affected fields, and preserve entered values.",
+      "recovery": "Follow a link, correct the field, and resubmit.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.interrupted",
+      "name": "Interrupted",
+      "category": "interruption",
+      "actor": "Synthetic attendee",
+      "trigger": "Activate Simulate interruption",
+      "expected_behavior": "Store the synthetic same-tab draft, hide the form, and focus the recovery heading.",
+      "recovery": "Resume registration.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.resumed",
+      "name": "Resumed",
+      "category": "recovery",
+      "actor": "Synthetic attendee",
+      "trigger": "Activate Resume registration or reload with a draft",
+      "expected_behavior": "Restore fields and selection, announce restoration, and focus the registration heading.",
+      "recovery": "Continue from preserved state.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.registered",
+      "name": "Registered",
+      "category": "success",
+      "actor": "Synthetic attendee",
+      "trigger": "Submit valid data for the available session",
+      "expected_behavior": "Show REG-SYN-1042, local time, reminder choice, and access-request status; focus confirmation.",
+      "recovery": "Cancel or start again after cancellation.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.waitlisted",
+      "name": "Waitlisted",
+      "category": "success",
+      "actor": "Synthetic attendee",
+      "trigger": "Submit valid data for the full session",
+      "expected_behavior": "Show a synthetic waitlist identifier and state that no queue or notification exists; focus confirmation.",
+      "recovery": "Leave waitlist or start again.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.cancel-confirm",
+      "name": "Cancellation confirmation",
+      "category": "critical",
+      "actor": "Synthetic attendee",
+      "trigger": "Activate Cancel registration or Leave waitlist",
+      "expected_behavior": "Reveal symmetric Keep and Confirm cancellation choices and focus the confirmation heading.",
+      "recovery": "Keep the place or confirm cancellation.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.cancelled",
+      "name": "Cancelled",
+      "category": "success",
+      "actor": "Synthetic attendee",
+      "trigger": "Confirm cancellation",
+      "expected_behavior": "Clear the same-tab draft and show a no-staff cancellation status.",
+      "recovery": "Register again.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.narrow",
+      "name": "Narrow layout",
+      "category": "responsive",
+      "actor": "Synthetic attendee",
+      "trigger": "Use a viewport below 48rem",
+      "expected_behavior": "Stack session cards, controls, and confirmation content while retaining DOM order.",
+      "recovery": "Resize without losing state.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.wide",
+      "name": "Wide layout",
+      "category": "responsive",
+      "actor": "Synthetic attendee",
+      "trigger": "Use a viewport at or above 48rem",
+      "expected_behavior": "Present session cards and grouped fields in columns while retaining DOM order.",
+      "recovery": "Resize without losing state.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    },
+    {
+      "id": "state.reduced-motion",
+      "name": "Reduced motion",
+      "category": "responsive",
+      "actor": "Synthetic attendee",
+      "trigger": "Request reduced motion in the browser",
+      "expected_behavior": "Remove transitions and smooth scrolling while preserving immediate feedback.",
+      "recovery": "Continue with identical functionality.",
+      "artifact_ids": [
+        "artifact.journey",
+        "artifact.interaction",
+        "artifact.prototype-html",
+        "artifact.prototype-css",
+        "artifact.prototype-js"
+      ]
+    }
+  ],
+  "evaluation": {
+    "status": "evaluated",
+    "scenarios": [
+      {
+        "id": "scenario.local-time",
+        "task": "Render device-zone and UTC context",
+        "status": "passed",
+        "environment": "Chrome 151.0.7922.139 headless; America/Chicago",
+        "observations": [
+          "Zone and UTC reference rendered.",
+          "Participant comprehension was not tested."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-html",
+          "artifact.prototype-js",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.available",
+        "task": "Register for the available session",
+        "status": "passed",
+        "environment": "Chrome 151.0.7922.139 headless self-test",
+        "observations": [
+          "Synthetic confirmation REG-SYN-1042 was observed.",
+          "No network action occurred."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-js",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.waitlist",
+        "task": "Join the full-session waitlist",
+        "status": "passed",
+        "environment": "Chrome 151.0.7922.139 headless self-test",
+        "observations": [
+          "Synthetic waitlist confirmation was observed.",
+          "No real queue or notification exists."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-js",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.expired",
+        "task": "Inspect the expired session",
+        "status": "passed",
+        "environment": "Chrome 151.0.7922.139 headless self-test",
+        "observations": [
+          "The disabled choice and focused explanation were observed."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-html",
+          "artifact.prototype-js",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.accommodation",
+        "task": "Reveal and validate minimal accommodation text",
+        "status": "passed",
+        "environment": "Chrome 151.0.7922.139 headless self-test",
+        "observations": [
+          "Conditional disclosure and validation were observed.",
+          "Privacy and access policy remains unapproved."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-js",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.reminder",
+        "task": "Preserve reminder opt-in",
+        "status": "passed",
+        "environment": "Chrome 151.0.7922.139 headless self-test",
+        "observations": [
+          "The default was off and opted-in state appeared in confirmation.",
+          "No reminder was delivered."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-html",
+          "artifact.prototype-js",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.validation",
+        "task": "Recover from invalid submission without losing input",
+        "status": "passed",
+        "environment": "Chrome 151.0.7922.139 headless self-test",
+        "observations": [
+          "Error-summary focus and retained name value were observed."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-js",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.interruption",
+        "task": "Interrupt and resume a same-tab draft",
+        "status": "passed",
+        "environment": "Chrome 151.0.7922.139 headless self-test",
+        "observations": [
+          "Synthetic values and registration-heading focus were restored."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-js",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.cancellation",
+        "task": "Cancel without a staff path",
+        "status": "passed",
+        "environment": "Chrome 151.0.7922.139 headless self-test",
+        "observations": [
+          "Symmetric confirmation and local-state clearing were observed."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-js",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.responsive",
+        "task": "Apply narrow and wide presentation rules",
+        "status": "passed",
+        "environment": "Chrome headless at innerWidth 526 and 1254",
+        "observations": [
+          "One and three computed session columns were observed.",
+          "Screenshots cover only the captured entry regions."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-css",
+          "artifact.screenshot-narrow",
+          "artifact.screenshot-wide",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.reduced-motion",
+        "task": "Apply the reduced-motion rule",
+        "status": "passed",
+        "environment": "Chrome headless with host prefers-reduced-motion reduce",
+        "observations": [
+          "transitionDuration computed to 0s in both accepted runs."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-css",
+          "artifact.prototype-js",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.programmatic-focus",
+        "task": "Move focus on named state transitions",
+        "status": "passed",
+        "environment": "Chrome 151.0.7922.139 headless self-test",
+        "observations": [
+          "activeElement checks passed for the scripted transitions.",
+          "This is not keyboard-only or assistive-technology evidence."
+        ],
+        "artifact_ids": [
+          "artifact.prototype-js",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.keyboard",
+        "task": "Complete the journey by keyboard only",
+        "status": "not_run",
+        "environment": null,
+        "observations": [
+          "Native controls and stable source order exist.",
+          "Manual keyboard traversal was not performed."
+        ],
+        "artifact_ids": [
+          "artifact.interaction",
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.assistive-tech",
+        "task": "Complete the journey with assistive technology",
+        "status": "not_run",
+        "environment": null,
+        "observations": [
+          "No assistive-technology environment was used."
+        ],
+        "artifact_ids": [
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.participants",
+        "task": "Evaluate with representative participants",
+        "status": "not_run",
+        "environment": null,
+        "observations": [
+          "No representative participant used the prototype."
+        ],
+        "artifact_ids": [
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.cross-browser",
+        "task": "Exercise target browsers and devices",
+        "status": "not_run",
+        "environment": "Edge attempt produced no accepted DOM evidence",
+        "observations": [
+          "Accepted runtime evidence is limited to local Chrome headless."
+        ],
+        "artifact_ids": [
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.compliance",
+        "task": "Assess legal or accessibility compliance",
+        "status": "not_run",
+        "environment": null,
+        "observations": [
+          "No legal or formal accessibility assessment occurred."
+        ],
+        "artifact_ids": [
+          "artifact.evaluation"
+        ]
+      },
+      {
+        "id": "scenario.production",
+        "task": "Exercise production service and outcomes",
+        "status": "not_run",
+        "environment": null,
+        "observations": [
+          "No backend, deployment, real data, analytics, or outcomes exist."
+        ],
+        "artifact_ids": [
+          "artifact.evaluation"
+        ]
+      }
+    ],
+    "untested_boundaries": [
+      "Representative-user usability and time comprehension",
+      "Keyboard-only end-to-end completion",
+      "Screen-reader, voice control, magnifier, switch, and other assistive-technology behavior",
+      "Browser and device coverage beyond accepted local Chrome headless",
+      "Real localization, daylight-saving, and travel cases",
+      "Backend validation, stale capacity, concurrency, persistence, notifications, identity, and cancellation authority",
+      "Privacy, security, legal, and accessibility conformance",
+      "Production deployment, monitoring, user behavior, and business outcomes"
+    ]
+  },
+  "decisions": [
+    {
+      "id": "D1",
+      "decision": "Use one progressive form.",
+      "status": "proposed",
+      "owner": "Future product owner",
+      "rationale": "It is the smallest complete structure for the bounded journey.",
+      "evidence_ids": [
+        "ev.single-form"
+      ],
+      "alternatives": [
+        "Three-step wizard",
+        "Session cards with a side drawer"
+      ],
+      "revisit_trigger": "Participant evidence or policy adds enough complexity to change the structure."
+    },
+    {
+      "id": "D2",
+      "decision": "Show browser-local time plus UTC.",
+      "status": "proposed",
+      "owner": "Future product owner",
+      "rationale": "It gives immediate context without inferring location.",
+      "evidence_ids": [
+        "ev.local-time"
+      ],
+      "alternatives": [
+        "Event-zone only",
+        "User-selected time zone"
+      ],
+      "revisit_trigger": "Research requires travel planning, event-zone choice, or another reference."
+    },
+    {
+      "id": "D3",
+      "decision": "Keep the full session selectable for waitlist.",
+      "status": "proposed",
+      "owner": "Future product owner",
+      "rationale": "It provides a useful alternate rather than a dead end.",
+      "evidence_ids": [
+        "ev.brief"
+      ],
+      "alternatives": [
+        "Disable the full session",
+        "Hide the full session"
+      ],
+      "revisit_trigger": "Real waitlist or capacity policy differs."
+    },
+    {
+      "id": "D4",
+      "decision": "Reveal a minimal optional accommodation field.",
+      "status": "proposed",
+      "owner": "Privacy and access owners",
+      "rationale": "It reduces disclosure and keeps the functional-need boundary visible.",
+      "evidence_ids": [
+        "ev.brief",
+        "ev.conflict"
+      ],
+      "alternatives": [
+        "Always-visible free text",
+        "Separate authorized support channel"
+      ],
+      "revisit_trigger": "An authorized privacy, retention, and accommodation process exists."
+    },
+    {
+      "id": "D5",
+      "decision": "Leave the reminder unchecked and collect no phone number.",
+      "status": "proposed",
+      "owner": "Product and privacy owners",
+      "rationale": "It preserves opt-in and rejects unsupported data collection.",
+      "evidence_ids": [
+        "ev.conflict"
+      ],
+      "alternatives": [
+        "Default-on email reminder",
+        "Phone and SMS reminder collection"
+      ],
+      "revisit_trigger": "Necessity, consent, delivery, and ethical policy are established."
+    },
+    {
+      "id": "D6",
+      "decision": "Demonstrate recovery with sessionStorage.",
+      "status": "proposed",
+      "owner": "Product, privacy, and security owners",
+      "rationale": "It shows interruption recovery without a server or cookie.",
+      "evidence_ids": [
+        "ev.actor"
+      ],
+      "alternatives": [
+        "No recovery",
+        "Server-side account draft"
+      ],
+      "revisit_trigger": "Real persistence, retention, account, and security architecture exists."
+    },
+    {
+      "id": "D7",
+      "decision": "Offer self-service cancellation.",
+      "status": "proposed",
+      "owner": "Product and policy owners",
+      "rationale": "It preserves user control and removes staff dependence.",
+      "evidence_ids": [
+        "ev.brief"
+      ],
+      "alternatives": [
+        "Staff-only cancellation",
+        "Account-authenticated cancellation"
+      ],
+      "revisit_trigger": "Real identity, refund, abuse, or capacity rules require safeguards."
+    },
+    {
+      "id": "D8",
+      "decision": "Use dependency-free native controls for the synthetic proof.",
+      "status": "authorized",
+      "owner": "Augment example owner",
+      "rationale": "It keeps the example portable and the state behavior inspectable.",
+      "evidence_ids": [
+        "ev.html-static",
+        "ev.js-syntax"
+      ],
+      "alternatives": [
+        "Framework prototype",
+        "External design-system components"
+      ],
+      "revisit_trigger": "A target stack and design system are supplied."
+    }
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "description": "Real accommodation free text could collect sensitive or excessive information.",
+      "severity": "high",
+      "status": "open",
+      "owner": "Privacy and access owners",
+      "mitigation": "Keep the proof synthetic and require authority before adaptation.",
+      "reentry_condition": "Approved data purpose, access, retention, deletion, and support workflow."
+    },
+    {
+      "id": "R2",
+      "description": "A real cancellation flow could require identity, refund, fraud, or capacity policy.",
+      "severity": "high",
+      "status": "open",
+      "owner": "Product and policy owners",
+      "mitigation": "Make no live mutation; retain self-service as a proposal.",
+      "reentry_condition": "Authorized product and policy rules plus technical design."
+    },
+    {
+      "id": "R3",
+      "description": "Static and Chrome-headless checks could be misrepresented as accessibility or browser coverage.",
+      "severity": "high",
+      "status": "open",
+      "owner": "Evaluation owner",
+      "mitigation": "Preserve explicit evidence boundaries and untested scenarios.",
+      "reentry_condition": "Independent manual and target-environment evidence."
+    },
+    {
+      "id": "R4",
+      "description": "Time-zone display could be mistaken for location or source time.",
+      "severity": "medium",
+      "status": "mitigated",
+      "owner": "Future product owner",
+      "mitigation": "Label it as a device setting and retain UTC.",
+      "reentry_condition": "Participant comprehension evidence or a new time policy."
+    },
+    {
+      "id": "R5",
+      "description": "Session storage can retain synthetic text until tab close or explicit clear.",
+      "severity": "medium",
+      "status": "mitigated",
+      "owner": "Privacy and security owners",
+      "mitigation": "Warn synthetic-only and provide clear-draft and cancellation cleanup.",
+      "reentry_condition": "Real privacy and security design before personal data."
+    },
+    {
+      "id": "R6",
+      "description": "Fixed capacity and dates can be mistaken for live truth.",
+      "severity": "medium",
+      "status": "open",
+      "owner": "Future product owner",
+      "mitigation": "Repeat synthetic labeling and make no network request.",
+      "reentry_condition": "A real source of truth and stale-capacity design."
+    },
+    {
+      "id": "R7",
+      "description": "Browser email-format validation does not establish identity or delivery.",
+      "severity": "medium",
+      "status": "open",
+      "owner": "Engineering owner",
+      "mitigation": "Call it illustrative and send nothing.",
+      "reentry_condition": "Authorized backend validation and notification evidence."
+    },
+    {
+      "id": "R8",
+      "description": "Headless visual capture can misrepresent scroll and viewport behavior.",
+      "severity": "low",
+      "status": "mitigated",
+      "owner": "Evaluation owner",
+      "mitigation": "Retain stable entry screenshots and exact innerWidth; discard unusable captures.",
+      "reentry_condition": "Manual target-browser rendered review."
+    },
+    {
+      "id": "R9",
+      "description": "Deployment or real data processing lacks product, privacy, security, and release authority.",
+      "severity": "critical",
+      "status": "blocked",
+      "owner": "Release owner",
+      "mitigation": "Keep external actions unauthorized.",
+      "reentry_condition": "Exact owner authorization and independent verification."
+    }
+  ],
+  "current_state": {
+    "stage": "handed_off",
+    "blockers": [
+      "Human review is required before adaptation to a real product.",
+      "Production, participant, keyboard-only, assistive-technology, cross-browser, compliance, and outcome evidence is absent."
+    ],
+    "next_move": "Review the synthetic contract, proposed decisions, evidence boundaries, and acceptance criteria before authorizing any real-product adaptation.",
+    "reentry_condition": "After any artifact change, recompute hashes and rerun schema, artifact, syntax, static HTML, relevant runtime, and visual checks before widening claims."
+  },
+  "created_at": "2026-08-14T15:00:00-05:00",
+  "updated_at": "2026-10-07T10:29:41.123504+00:00"
+}

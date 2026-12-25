@@ -1,0 +1,325 @@
+{
+  "signalhouse_version": "0.2.0",
+  "record_updated": "2026-07-19T12:00:00Z",
+  "creator": {
+    "name": "Mara",
+    "niche": "Practical apartment repair triage for renters",
+    "point_of_view": "Calm documentation and bounded action beat panic or bravado.",
+    "voice_evidence": [
+      "inputs/sample-posts.md"
+    ],
+    "constraints": [
+      "3 hours per week",
+      "no client-home filming",
+      "no legal advice",
+      "no daily posting"
+    ],
+    "energy_budget": "two creation blocks and three short participation blocks per week",
+    "non_negotiables": [
+      "do not encourage unsafe repairs",
+      "do not manufacture conflict with landlords"
+    ]
+  },
+  "inputs": [
+    {
+      "id": "src-niche",
+      "path": "inputs/niche-and-constraints.md",
+      "kind": "user_supplied",
+      "currentness": "observed"
+    },
+    {
+      "id": "src-posts",
+      "path": "inputs/sample-posts.md",
+      "kind": "user_supplied",
+      "currentness": "observed"
+    },
+    {
+      "id": "src-audience",
+      "path": "inputs/audience-notes.md",
+      "kind": "user_supplied",
+      "currentness": "observed"
+    },
+    {
+      "id": "src-export",
+      "path": "inputs/platform-export.json",
+      "kind": "dated_export",
+      "currentness": "observed"
+    },
+    {
+      "id": "src-offer",
+      "path": "inputs/offer-idea.md",
+      "kind": "user_idea",
+      "currentness": "observed"
+    }
+  ],
+  "audience": {
+    "hypotheses": [
+      {
+        "claim": "First-time renters value clear boundaries between safe small repairs and maintenance calls.",
+        "status": "inferred",
+        "basis": [
+          "src-audience",
+          "src-export"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "observation": "Audience notes report repeated safety and escalation questions.",
+        "status": "observed",
+        "source": "src-audience"
+      },
+      {
+        "observation": "The two exported posts received 215 saves in total.",
+        "status": "observed",
+        "source": "src-export"
+      }
+    ],
+    "unknowns": [
+      "whether followers will join an email list",
+      "whether the proposed PDF solves a paid problem"
+    ]
+  },
+  "platform": {
+    "observations": [
+      {
+        "claim": "The supplied short video had more impressions and saves than the supplied single image.",
+        "status": "observed",
+        "source": "src-export",
+        "as_of": "2026-06-30"
+      }
+    ],
+    "assumptions": [
+      {
+        "claim": "Carousels always receive twice the reach of single images.",
+        "status": "stale",
+        "as_of": "2023",
+        "use": "not_safe_for_strategy"
+      }
+    ]
+  },
+  "strategy": {
+    "creator_thesis": "Mara helps renters decide what to touch, what to document, and when to stop, so small apartment problems stay small.",
+    "pillars": [
+      "Five-minute fixes",
+      "Evidence before escalation",
+      "Know when to stop"
+    ],
+    "signature_archetype": "The Three-Way Triage: try it, document it, or call maintenance",
+    "two_week_rhythm": [
+      {
+        "day": "Tuesday",
+        "type": "triage post",
+        "effort": "medium"
+      },
+      {
+        "day": "Thursday",
+        "type": "photo evidence note",
+        "effort": "low"
+      },
+      {
+        "day": "Saturday",
+        "type": "reply-led follow-up",
+        "effort": "low"
+      }
+    ],
+    "diagnostic": [
+      {
+        "priority": 1,
+        "constraint": "owned audience path is untested",
+        "next_observation": "measure consent-based checklist joins"
+      },
+      {
+        "priority": 2,
+        "constraint": "offer demand is hypothetical",
+        "next_observation": "collect triage questions before building paid PDF"
+      },
+      {
+        "priority": 3,
+        "constraint": "format belief is stale",
+        "next_observation": "compare two matched formats without universalizing the result"
+      }
+    ]
+  },
+  "content_items": [
+    {
+      "id": "content-001",
+      "title": "The repair starts before the repair",
+      "artifact": "content/approved/repair-starts-before-repair.md",
+      "status": "reviewed",
+      "lineage": [
+        "src-posts",
+        "src-audience"
+      ],
+      "channel": "example-social",
+      "currentness": "observed",
+      "rights_status": "clear",
+      "disclosure_status": "not_applicable",
+      "human_approval": false,
+      "body": "# The repair starts before the repair\n\nIf something in your apartment is leaking, wobbling, or making a new noise, your first move may be a photo.\n\nTake one wide shot so another person can see where the problem lives. Take one close shot so they can see the damage. Add a ruler, coin, or ordinary object for scale. Then photograph the floor or cabinet below it.\n\nYou have not fixed anything yet. You have made the next decision easier, whether that decision is a safe five-minute adjustment or a maintenance request that arrives with useful evidence.\n\nSave this for the moment when the drip makes everyone forget the boring part.",
+      "family": "Repair documentation",
+      "format": "Long-form note"
+    },
+    {
+      "id": "content-002",
+      "title": "The three-way leak check",
+      "artifact": "content/approved/three-way-leak-check.md",
+      "status": "reviewed",
+      "lineage": [
+        "src-niche",
+        "src-posts"
+      ],
+      "channel": "example-social",
+      "currentness": "inferred",
+      "rights_status": "clear",
+      "disclosure_status": "not_applicable",
+      "human_approval": false,
+      "body": "# The three-way leak check\n\nWater under the sink gives you three jobs, in order.\n\nFirst, stop using the fixture. Second, find out whether the water appears only when the tap or drain runs. Third, look for an accessible shutoff without forcing anything.\n\nIf the source is obvious, the shutoff turns normally, and you know how to contain the water, try the bounded step you already understand.\n\nIf the source is unclear, document it.\n\nIf water is near electricity, spreading through a wall, or the shutoff is stuck, stop and call maintenance.\n\nThe useful skill is not fixing everything. It is knowing which lane you are in.",
+      "family": "Three-way leak check",
+      "format": "Checklist post"
+    },
+    {
+      "id": "content-003",
+      "title": "Why the boring photo matters",
+      "artifact": "content/approved/boring-photo-script.md",
+      "status": "reviewed",
+      "lineage": [
+        "src-posts",
+        "src-audience"
+      ],
+      "channel": "short-video",
+      "currentness": "observed",
+      "rights_status": "clear",
+      "disclosure_status": "not_applicable",
+      "human_approval": false,
+      "body": "# Why the boring photo matters\n\n[Open on a cabinet leak, then pull back.]\n\nThis close-up tells me there is water. It does not tell me where the water is going.\n\n[Show the wide shot.]\n\nNow I can see the cabinet, the floor, and the outlet beside it.\n\n[Place a ruler beside the damp area.]\n\nOne more photo gives the problem scale. Tomorrow's photo can show whether it changed.\n\nThe boring photo is not for social media. It is for the person who has to make the next decision.\n\n[End card: Wide. Close. Scale. Below. Shutoff.]",
+      "family": "Repair documentation",
+      "format": "Short-video script"
+    }
+  ],
+  "participation": {
+    "plan": [
+      "Answer three real triage questions each week",
+      "Turn repeated questions into a Friday follow-up",
+      "Ask what step made someone stop and call maintenance"
+    ],
+    "ugc": [
+      {
+        "idea": "Invite anonymized before-and-after documentation stories",
+        "status": "deferred_until_consent_language"
+      }
+    ],
+    "bridge": {
+      "public_value": "free one-page photo checklist",
+      "response": "reply with the repair category people find hardest to document",
+      "owned_continuation": "optional email delivery of the checklist and future revisions",
+      "pressure": "low",
+      "human_action": "approve copy and configure the form"
+    }
+  },
+  "business": {
+    "owned_assets": [
+      {
+        "type": "email",
+        "status": "proposed",
+        "value": "updated repair documentation checklist"
+      }
+    ],
+    "offers": [
+      {
+        "name": "Renter Repair Triage",
+        "price": 19,
+        "evidence": "user idea only",
+        "delivery_burden": "unknown"
+      }
+    ],
+    "offer_fit": "not_yet",
+    "clickpath": [
+      "useful post",
+      "free checklist invitation",
+      "consent-based email join",
+      "future offer only after demand evidence"
+    ],
+    "revenue_risks": [
+      "building a paid guide before learning which triage decisions are difficult"
+    ]
+  },
+  "measurement": {
+    "metric_definitions": [
+      "meaningful replies per post",
+      "saves per impression",
+      "qualified checklist joins",
+      "repeat participant count"
+    ],
+    "experiments": [
+      {
+        "hypothesis": "A practical checklist invitation earns qualified joins without pressure.",
+        "smallest_change": "offer it on two relevant posts",
+        "stop_condition": "pause if replies show confusion or mistrust"
+      }
+    ],
+    "results": [],
+    "interpretations": []
+  },
+  "governance": {
+    "rights": [
+      {
+        "item": "creator samples",
+        "status": "clear",
+        "basis": "creator-supplied"
+      },
+      {
+        "item": "direct-message testimonial",
+        "status": "unclear",
+        "basis": "no usage consent recorded"
+      }
+    ],
+    "disclosures": [],
+    "approvals": [],
+    "risks": [
+      {
+        "risk": "repair content mistaken for universal safety advice",
+        "mitigation": "bounded steps and explicit stop conditions"
+      }
+    ]
+  },
+  "learnings": [
+    {
+      "claim": "The weak testimonial cannot be used as strong social proof and lacks usage consent.",
+      "status": "observed",
+      "source": "src-audience"
+    }
+  ],
+  "_companion_demo": true,
+  "_companion_label": "Fictional first-value example; native record is read-only here.",
+  "_companion_sources": [
+    {
+      "path": "inputs/sample-posts.md",
+      "name": "Creator-supplied sample posts",
+      "status": "observed",
+      "id": "src-posts",
+      "text": "# Sample posts\n\n## Post one\n\nBefore you send the angry maintenance email, take five boring photos. One wide shot. One close-up. One with a ruler. One of the floor below it. One of the shutoff valve. Boring evidence is useful evidence.\n\n## Post two\n\nThe loose cabinet hinge is not a personality test. Tighten the two screws that hold the plate to the cabinet first. If they spin without catching, stop. That is a different repair, and forcing it usually turns a five-minute job into a deposit argument."
+    },
+    {
+      "path": "inputs/audience-notes.md",
+      "name": "Rough audience notes",
+      "status": "observed",
+      "id": "src-audience",
+      "text": "# Rough audience notes\n\n- Mostly first-time renters in older buildings.\n- People save the practical checklists.\n- Questions often ask whether something is safe to try or should go to maintenance.\n- A few property managers follow quietly.\n- Weak testimonial from a direct message: \"This was helpful, I think. I sent better pictures and they came faster.\""
+    },
+    {
+      "path": "inputs/platform-export.json",
+      "name": "Example-social export · 30 June 2026",
+      "status": "observed",
+      "id": "src-export",
+      "text": "{\n  \"as_of\": \"2026-06-30\",\n  \"platform\": \"example-social\",\n  \"posts\": [\n    {\"id\": \"p1\", \"format\": \"single_image\", \"impressions\": 2100, \"replies\": 8, \"comments\": 12, \"saves\": 94, \"shares\": 19, \"clicks\": 17},\n    {\"id\": \"p2\", \"format\": \"short_video\", \"impressions\": 4800, \"replies\": 15, \"comments\": 28, \"saves\": 121, \"shares\": 31, \"clicks\": 22}\n  ]\n}"
+    },
+    {
+      "path": "inputs/offer-idea.md",
+      "name": "Offer idea",
+      "status": "observed",
+      "id": "src-offer",
+      "text": "# Offer idea\n\nA $19 \"Renter Repair Triage\" PDF with photo checklists and simple decision trees for try it, document it, or call maintenance."
+    }
+  ]
+}

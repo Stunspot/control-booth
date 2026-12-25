@@ -1,0 +1,15 @@
+{
+  "format": "voice-creation-job/v1",
+  "title": "Hume selected-voice audition",
+  "policy": {"location": "cloud", "billing": "no-charge"},
+  "backend": {
+    "name": "external", "route_id": "hume-octave1", "model_revision": "1",
+    "tool": "Hume API or an available Hume connector",
+    "location": "cloud", "billing": "unknown", "direction_support": "prose",
+    "voice_id": "YOUR_SELECTED_VOICE_ID"
+  },
+  "voice": {"mode": "preset", "authorization_note": ""},
+  "settings": {},
+  "output_dir": "hume-audition",
+  "segments": [{"id": "line-0001", "text": "Welcome back. Your story is ready to begin.", "direction": "Warm and reassuring, with a little anticipation."}]
+}

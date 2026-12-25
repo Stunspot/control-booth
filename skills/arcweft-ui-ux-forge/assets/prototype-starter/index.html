@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experience prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to prototype</a>
+  <header class="site-header">
+    <p class="eyebrow">Interactive hypothesis</p>
+    <h1>Experience prototype</h1>
+    <p>Replace this introduction with the user's task, not a product slogan.</p>
+  </header>
+  <main id="main" tabindex="-1">
+    <section aria-labelledby="task-heading">
+      <h2 id="task-heading">Primary task</h2>
+      <p id="prototype-boundary">This starter demonstrates structure and state handling. It does not prove production behavior or accessibility conformance.</p>
+      <form id="prototype-form" novalidate aria-describedby="prototype-boundary">
+        <div id="error-summary" class="notice notice-error" role="alert" tabindex="-1" hidden></div>
+        <div class="field">
+          <label for="task-input">Required information</label>
+          <p id="task-help" class="help">Use realistic content and explain why this information is needed.</p>
+          <input id="task-input" name="task-input" aria-describedby="task-help task-error" required>
+          <p id="task-error" class="error" hidden></p>
+        </div>
+        <div class="actions">
+          <button type="submit">Continue</button>
+          <button type="button" class="secondary" id="cancel-action">Cancel</button>
+        </div>
+      </form>
+      <div id="success-state" class="notice notice-success" role="status" tabindex="-1" hidden>
+        <h2>Task state changed</h2>
+        <p>Replace this with the observable result and a safe next action.</p>
+        <button type="button" id="reset-action">Return to the task</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Prototype evidence belongs in the case evaluation record.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

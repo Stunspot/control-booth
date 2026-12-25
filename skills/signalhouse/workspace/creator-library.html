@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signalhouse</title>
+<link rel="icon" href="assets/signalhouse.ico">
+<link rel="stylesheet" href="work.css">
+<link rel="stylesheet" href="companion.css"><link rel="stylesheet" href="restored-skins.css">
+<script defer src="common.js"></script>
+<script defer src="companion.js"></script>
+</head>
+<body data-product="signalhouse">
+<div class="return-to-rehearsal"><a href="/">Return to the publication rehearsal</a></div>
+<a class="skip" href="#work">Skip to work</a>
+<header>
+  <div class="brand"><h1>Signalhouse</h1><p>Choose the version you want to share.</p></div>
+  <div class="actions">
+    <button id="refresh">Refresh selected creator folder</button>
+    <label class="appearance-control">Appearance<select id="theme" aria-label="Appearance"><option value="studio">Broadcast Studio · dark</option><option value="press">Copper Letterpress</option><option value="ember">Ember</option><option value="paper">Paper</option></select></label><button id="storage">Choose creator folder</button><button id="exit">Exit Signalhouse</button>
+  </div>
+</header>
+<div id="message" role="status" aria-live="polite" hidden></div>
+<div class="companion-shell">
+  <aside aria-label="Your creator work">
+    <label>Find a creator or subject<input id="search" type="search" autocomplete="off"></label>
+    <nav id="list" aria-label="Creator work"></nav>
+    <button id="example" class="example-link">Explore the fictional example</button>
+    <footer>
+      <span id="location"></span>
+
+    </footer>
+  </aside>
+  <main id="work" tabindex="-1"><p class="empty">Opening your work…</p></main>
+</div>
+<dialog id="dialog"></dialog>
+</body>
+</html>
+
+
+

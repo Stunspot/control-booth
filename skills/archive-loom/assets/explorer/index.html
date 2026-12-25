@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; media-src 'self' https: http:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Archive Loom · Explorer</title>
+<link rel="icon" href="archive-loom.ico" type="image/x-icon">
+<link rel="apple-touch-icon" href="archive-loom-icon.png">
+<link rel="stylesheet" href="explorer.css">
+<link rel="stylesheet" href="threadspace.css">
+<link rel="stylesheet" href="material-themes.css">
+<link rel="stylesheet" href="reading.css">
+</head>
+<body data-theme="threadspace">
+<a class="skip" href="#workspace">Skip to archive</a>
+<header class="masthead">
+  <a class="wordmark" href="#workspace" aria-label="Archive Loom — return to all material"><span class="monogram" aria-hidden="true">AL</span><span>ARCHIVE LOOM<small>A working atlas of what you know</small></span></a>
+  <div class="search-field"><label for="search" id="search-label">Find a video</label><input id="search" type="search" placeholder="Title, channel, or something said…" autocomplete="off"></div>
+  <div class="theme-control"><label for="theme-choice">Theme</label><select id="theme-choice"><option value="threadspace">THREADSPACE</option><option value="lightfield">LIGHTFIELD</option><option value="monolith">MONOLITH</option></select><span id="theme-status" class="visually-hidden" role="status"></span></div>
+  <button type="button" id="library-exit" hidden>Exit Archive Loom</button>
+  <div class="edition"><span class="live-dot" aria-hidden="true"></span> <span id="theme-name">THREADSPACE</span> / LOCAL <span id="edition-date"></span></div>
+</header>
+<div class="app-shell">
+<aside class="rail" aria-label="Archive controls">
+  <p class="eyebrow">Your collection</p><h1 id="archive-name">Archive Loom</h1><p class="rail-description">Find a video. Watch it, read it, then follow the ideas worth keeping.</p>
+<nav aria-label="Main navigation" id="view-nav">
+  <button type="button" data-view="videos">Videos <small>Watch and return</small></button>
+</nav>
+<section class="playlist-rail" aria-labelledby="playlist-rail-heading">
+  <div class="rail-section-heading"><h2 id="playlist-rail-heading">Playlists</h2><button id="sidebar-new-list" type="button">Keep viewing order</button></div>
+  <nav id="sidebar-playlists" aria-label="Your playlists"></nav>
+</section>
+<details id="channel-rail" class="channel-rail" hidden><summary>Channels <small id="channel-summary">Browse recordings by channel</small></summary><nav id="sidebar-channels" aria-label="Channels in this archive"></nav></details>
+<details id="idea-nav"><summary>Explore ideas <small>Connections, questions, and work with AI</small></summary><div class="idea-nav-list">
+  <button type="button" data-view="browse">All material</button>
+  <button type="button" data-view="graph">Connections</button>
+  <button type="button" data-view="landscape">Landscape</button>
+  <button type="button" data-view="timeline">Timeline</button>
+  <button type="button" data-view="lineage">Source lineage</button>
+  <button type="button" data-view="coverage">Questions</button>
+  <button type="button" data-view="paths">Learning paths</button>
+</div></details>
+<details id="saved-controls"><summary>Library data</summary>
+  <p id="save-status" class="save-status" role="status">Checking how this library saves…</p>
+  <p class="hint">Read the save status above: a local library writes playlists and playback progress to the vault; an offline snapshot uses this browser. Export a backup before replacing either copy. Watching is not evidence of learning.</p>
+  <div class="inline-actions"><button id="export-library" type="button">Export backup</button><button id="import-library" type="button">Import backup</button></div><input id="library-file" type="file" accept=".json,application/json" hidden>
+  <details id="legacy-views"><summary>Saved searches</summary><section class="saved-section" aria-labelledby="saved-heading"><h2 id="saved-heading">Saved filters</h2><input id="view-name" maxlength="100" hidden><button id="save-view" type="button">Save filter</button><div id="saved-list"></div><div class="inline-actions"><button id="export-view" type="button">Export filter</button><button id="import-view" type="button">Import filter</button></div><input id="view-file" type="file" accept=".json,application/json" hidden></section></details>
+</details>
+  <div class="rail-footer">Your files stay yours.<br>This library stays on your computer.</div>
+</aside>
+<main id="workspace" tabindex="-1">
+  <div class="workspace-intro"><div><p class="eyebrow" id="view-kicker">Your recordings</p><h2 id="view-title" tabindex="-1">Videos in your archive</h2></div><button id="help-toggle" class="text-button" type="button" aria-expanded="false" aria-controls="help">How to use this</button></div>
+  <div id="help" class="help-panel" hidden><p>Start in Videos to find and watch recordings. Open a card to keep its player, transcript, and linked archive insights together; playback stays paused until you press Play. Choose Explore ideas → All material for transcripts, documents, interpretations, authored work, and collection-wide browsing without a known query. Back to previous item retraces reading; Return to results keeps your filters. The Archive Loom wordmark returns to Videos. Saved searches live under Library data.</p><p>Click a video card to open it above the sorted results. Playback starts only when you press Play. Read its description, search or jump through the transcript, and see connected archive insights in the same card. The control strip below the open panes contains Theater mode, Watched, Watch later, and Add to playlist. Choose Close to return to the cards. Closed cards keep Watched at the top. Videos start sorted by channel A–Z, then oldest publication first. Undated videos follow dated ones, ordered by archive date.</p><p>Search is in the header. Expand Channels in the sidebar to browse recordings by channel. Your playlists are also in the sidebar. A numbered series can still be played or saved from the Playlists page. Explore ideas is separate from watching and includes the optional Use with AI collection.</p><p>Keyboard: Tab moves among controls; Enter or Space opens a video card. This is a dated snapshot; reopen Archive Loom after archive changes.</p></div>
+<section class="filter-bar" aria-label="Browse and filter material"><div id="kind-control"><label for="kind-filter">Show</label><select id="kind-filter"><option value="all">All item kinds</option><option value="source">Sources</option><option value="concept">Concepts</option><option value="question">Questions</option><option value="artifact">Compositions</option></select></div><div id="topic-control"><label for="topic-filter">Topic</label><select id="topic-filter"><option value="all">Every topic</option></select></div><div id="relation-control"><label for="relation-filter">Connection</label><select id="relation-filter"><option value="all">Every relationship</option></select></div><label id="idea-stale-control" class="check-label"><input type="checkbox" id="idea-stale-filter">Needs revisiting</label><div id="video-channel-control"><label for="video-channel">Channel</label><select id="video-channel"><option value="all">Every channel</option></select></div><div id="watch-control"><label for="watch-filter">Watching</label><select id="watch-filter"><option value="all">All videos</option><option value="unwatched">Not watched</option><option value="in-progress">In progress</option><option value="watched">Watched</option></select></div><button type="button" id="reset-filters">Clear filters</button></section>
+<div id="material-controls" class="material-controls"><div><label for="material-filter">Source format</label><select id="material-filter"><option value="all">All formats and interpretations</option><option value="text">Text / transcript</option><option value="audio">Audio</option><option value="video">Video</option><option value="document">Document</option><option value="image">Image</option><option value="metadata">Metadata only</option></select></div><div><label for="source-channel-filter">Source channel</label><select id="source-channel-filter"><option value="all">Every source channel</option></select></div><div><label for="material-sort">Material order</label><select id="material-sort"><option value="recent">Recently archived / created</option><option value="title">Title A–Z</option></select></div></div>
+<div class="video-tools" id="video-tools"><label for="video-sort">Sort by</label><select id="video-sort"><option value="channel-asc">Channel A–Z, then oldest video</option><option value="added-newest">Recently archived</option><option value="added-oldest">First archived</option><option value="published-newest">Newest publication</option><option value="published-oldest">Oldest publication</option><option value="title-asc">Title A–Z</option><option value="title-desc">Title Z–A</option><option value="duration-longest">Longest first</option><option value="duration-shortest">Shortest first</option><option value="series-asc">Chapter number</option></select><details id="more-filters"><summary>More filters</summary><div class="more-filter-fields"><div id="video-topic-control"><label for="video-topic">Topic mentioned</label><input id="video-topic" type="search" list="video-topic-options" placeholder="e.g. neural network"><datalist id="video-topic-options"></datalist></div><div><label for="video-series">Numbered series</label><select id="video-series"><option value="all">Every series</option></select></div><label class="check-label"><input type="checkbox" id="stale-filter">Related work needs revisiting</label></div></details></div>
+<div class="scope-bar"><p id="scope-status" role="status"></p></div>
+<section id="video-stage" class="video-stage" aria-label="Open video" tabindex="-1" hidden></section>
+<div class="work-grid" id="work-grid"><section id="view-content" aria-labelledby="view-title"></section><aside id="detail" aria-label="Item and evidence inspector" tabindex="-1"></aside></div>
+<details id="research-desk" class="research-desk" hidden><summary><strong>Use with AI</strong> <span id="basket-count">0 items</span></summary><p>Choose source material for a comparison, learning path, or other work with your AI. This has no effect on playback or playlists. Exports include retained text and source bindings; binary media files stay in the vault. Local file links do not travel by themselves.</p><div class="inline-actions"><label class="check-label"><input id="selection-only" type="checkbox">Show chosen items only</label><button id="select-visible" type="button">Add visible items</button></div><p id="selection-summary">Nothing chosen yet.</p><div id="selection-items"></div><div class="selection-actions"><label for="task-intent">What should your AI do?</label><select id="task-intent"><option value="compare">Compare explanations and assumptions</option><option value="yammerknit">Build a complete Yammerknit across them</option><option value="learn">Prepare a learning path</option><option value="brief">Write an evidence-grounded brief</option><option value="examples">Find demonstrations and useful examples</option></select><div class="inline-actions"><button type="button" id="export-packet">Export task for AI</button><button type="button" id="export-markdown">Export complete text</button><button type="button" id="clear-selection">Clear chosen items</button></div></div></details>
+  <p class="snapshot-note" id="snapshot-note"></p>
+</main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="noscript">This explorer needs JavaScript enabled. Your source notes and transcripts remain readable directly in the vault.</p></noscript>
+<script>window.ARCHIVE_LOOM = __ARCHIVE_LOOM_DATA__;</script>
+<script src="themes.js"></script>
+<script src="explorer.js"></script>
+</body>
+</html>

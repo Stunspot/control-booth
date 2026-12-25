@@ -1,0 +1,14 @@
+name: signalhouse-core-transfer
+version: 0.2.0
+case_file: core-transfer-cases.yaml
+case_count: 12
+dimensions:
+  - state_continuity
+  - evidence_separation
+  - composition_quality
+  - platform_currentness
+  - trust_first_monetization
+  - authority_gating
+  - graceful_degradation
+status: definitions_only
+note: These cases define behavioral expectations. They are not evidence that a host model passed them.

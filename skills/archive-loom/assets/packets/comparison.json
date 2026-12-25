@@ -1,0 +1,21 @@
+{
+  "kind": "comparison",
+  "title": "Compare the purpose before borrowing the rule",
+  "body": "# Compare the purpose before borrowing the rule\n\nBoth synthetic sources describe bounded exceptions, but the conditions differ. In the editing example, a blocked reply prevents a draft from progressing; another piece can be pulled after recording the blockage (source s-9fae05b0cd7ba047f81c6718, 00:24–00:32). In the incident example, restoration urgency interrupts planned work; the duty lead explains the need and names what is displaced (source s-cb9fdccffd854cc1dc5c3783, 00:00–00:16).\n\n| Dimension | Editing fixture | Incident fixture |\n|---|---|---|\n| Default concern | Finish pieces before starting more | Keep planned work while restoring service promptly |\n| Exception trigger | A draft blocked on a reply | An incident that cannot await an ordinary slot |\n| Visibility | Record the blockage | State urgency and name displaced work |\n| Review boundary | Change a local limit when evidence warrants | Inspect recurring urgent-slot use weekly |\n\nThe useful analogy is an accountable exception: name its trigger, capacity and consequence. It is not evidence that an incident policy should be copied into editing. Completion count and restoration time express different aims (s-cb9fdccffd854cc1dc5c3783, 00:24–00:40). Neither fixture provides empirical evidence for an optimal number; the editing source explicitly rejects a universal one-item rule (s-9fae05b0cd7ba047f81c6718, 00:32–00:40).\n\nA practical next question is: which currently invisible commitment would this proposed exception displace, and which outcome would tell us whether the choice helped? This is a model-authored transfer prompt grounded in the invented examples, not advice established by field research.\n",
+  "source_ids": [
+    "s-9fae05b0cd7ba047f81c6718",
+    "s-cb9fdccffd854cc1dc5c3783"
+  ],
+  "concept_ids": [
+    "example-visible-commitments",
+    "example-recorded-exception",
+    "example-revisable-limit",
+    "example-urgent-slot",
+    "example-real-queue",
+    "example-outcome-choice"
+  ],
+  "source_hashes": {
+    "s-9fae05b0cd7ba047f81c6718": "d5159e973369df7e9f66c897c696238a033036d208c4af2c0c10af479674a132",
+    "s-cb9fdccffd854cc1dc5c3783": "d52af288b7b389914094e21f0199c051311488463580d8a0a2d02ca31c61c8c8"
+  }
+}

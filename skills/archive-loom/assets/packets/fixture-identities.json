@@ -1,0 +1,15 @@
+{
+  "purpose": "Synthetic examples only; import with the exact URL and unchanged VTT bytes.",
+  "sources": {
+    "work-in-progress": {
+      "url": "https://example.org/archive-loom/work-in-progress",
+      "id": "s-9fae05b0cd7ba047f81c6718",
+      "sha256": "d5159e973369df7e9f66c897c696238a033036d208c4af2c0c10af479674a132"
+    },
+    "urgent-work": {
+      "url": "https://example.org/archive-loom/urgent-work",
+      "id": "s-cb9fdccffd854cc1dc5c3783",
+      "sha256": "d52af288b7b389914094e21f0199c051311488463580d8a0a2d02ca31c61c8c8"
+    }
+  }
+}

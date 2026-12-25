@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "label": "illustrative incumbent",
+    "conditions": {
+      "workload": "illustrative request cohort A",
+      "environment": "same asserted machine and runtime configuration",
+      "metric": "request latency",
+      "unit": "ms",
+      "boundary": "request start through response body complete; warmed process"
+    }
+  },
+  "candidate": {
+    "label": "illustrative candidate",
+    "conditions": {
+      "workload": "illustrative request cohort A",
+      "environment": "same asserted machine and runtime configuration",
+      "metric": "request latency",
+      "unit": "ms",
+      "boundary": "request start through response body complete; warmed process"
+    }
+  },
+  "direction": "lower",
+  "data_use": "exploration",
+  "pairing_basis": "Illustrative synthetic blocks; each pair uses the same input, with order alternated between blocks. No experiment was performed.",
+  "observations": [
+    {"id": "block-1", "baseline": {"status": "ok", "value": 100}, "candidate": {"status": "ok", "value": 80}},
+    {"id": "block-2", "baseline": {"status": "ok", "value": 120}, "candidate": {"status": "ok", "value": 90}},
+    {"id": "block-3", "baseline": {"status": "ok", "value": 110}, "candidate": {"status": "timeout", "value": null}},
+    {"id": "block-4", "baseline": {"status": "error", "value": null}, "candidate": {"status": "ok", "value": 70}}
+  ]
+}

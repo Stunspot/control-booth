@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://collaborative-dynamics.local/schemas/cd-architecture-view-v1.json",
+  "title": "CD Architecture View v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "view_id", "title", "view_type", "purpose", "source", "nodes", "edges"],
+  "properties": {
+    "format": {"const": "cd-architecture-view/v1"},
+    "view_id": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "view_type": {"enum": ["topology", "interaction"]},
+    "theme": {"enum": ["dark", "light"]},
+    "purpose": {"type": "object", "required": ["audience", "decision", "concerns"]},
+    "source": {"type": "object", "required": ["case_id", "case_digest", "case_artifact"], "properties": {"case_digest": {"type": "string", "pattern": "^[A-Fa-f0-9]{64}$"}}},
+    "nodes": {"type": "array", "minItems": 1, "maxItems": 16},
+    "edges": {"type": "array"},
+    "boundaries": {"type": "array"}
+  }
+}

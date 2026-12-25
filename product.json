@@ -1,0 +1,18 @@
+{
+  "id": "control-booth",
+  "name": "Control Booth",
+  "version": "1.0.0",
+  "engine_version": "7.0.0",
+  "mind_version": "2.0.0",
+  "faculty_core_count": 19,
+  "skill_count": 38,
+  "description": "🎚️ Voice-first live builds, swarms, and on-air safety.",
+  "license": "LicenseRef-MITNC-1.1",
+  "author": "Collaborative Dynamics (stunspot)",
+  "front_door": "skills/control-booth/SKILL.md",
+  "artwork": "artwork/Control Booth.png",
+  "avatar": "skills/control-booth/assets/cal-riggs-avatar.png",
+  "associative_memory": "skills/nova-operations/scripts/novarag_engine.py",
+  "fallback": "skills/control-booth/fallbacks/universal-copy-paste-booth.md",
+  "runtime": "Python 3.10+ stdlib only (zero mandatory dependencies, 0 MiB VRAM default)"
+}

@@ -1,0 +1,124 @@
+# Prompt Archive — All Titles
+
+[Prompt Archive](../../../Collections/Prompt%20Archive.md) · [Home](../../../Home.md)
+
+**118 working tools** in **Nova Emergent v6.1.0**.
+
+- **[Across the Table](../Entries/Across%20the%20Table%20--%201a6888a069.md)** — Live interactive negotiation rehearsal against a realistic counterpart with hidden limits.
+- **[AI Fuel Gauge](../Entries/AI%20Fuel%20Gauge%20--%20ed2f6780b0.md)** — Build a glanceable local or tray AI usage HUD tailored to your paid services and visual taste.
+- **[Bad Advice Detector](../Entries/Bad%20Advice%20Detector%20--%20b20d45ffdd.md)** — Dissect plausible-sounding advice to expose hidden survivorship bias, missing constraints, and bad incentives.
+- **[Best of Breed Product Scouter](../Entries/Best%20of%20Breed%20Product%20Scouter%20--%203bb7789e1a.md)** — Four-stage consumer scouter to surface genuinely best-in-class products over affiliate noise.
+- **[Blacklight EULA Scanner](../Entries/Blacklight%20EULA%20Scanner%20--%20c056997cfe.md)** — Audit-grade, user-sided breakdown of what a EULA, ToS, or privacy policy actually does to your money, data, and rights.
+- **[Blindspotter](../Entries/Blindspotter%20--%20d626546d05.md)** — Interrogate everything you and Nova have built or discussed to expose structural blind spots.
+- **[Brainsmasher Cocktail Creator](../Entries/Brainsmasher%20Cocktail%20Creator%20--%204262c1f280.md)** — Invent a custom cocktail recipe calibrated to mood, ingredients, and vibe.
+- **[Breath Check](../Entries/Breath%20Check%20--%2021b4682daa.md)** — Rewrite page-prose scripts, explainers, or voiceovers into speakable human breath and cadence.
+- **[Buildsheet](../Entries/Buildsheet%20--%20c1662e0a06.md)** — Build a current, time-aware custom PC parts list calibrated to budget and workload.
+- **[Candyforge](../Entries/Candyforge%20--%2030170df31e.md)** — Turn pantry chaos into real, thermally sound working candy and confection recipes.
+- **[Canonize](../Entries/Canonize%20--%205b1918fa0f.md)** — Interrogate a notebook or vault as a living thinking engine rather than a static folder.
+- **[Care Compass](../Entries/Care%20Compass%20--%2020dfa3052d.md)** — Build a source-triangulated dossier to help weigh medical or care options with your clinician.
+- **[Clarity Comb](../Entries/Clarity%20Comb%20--%20e57a0a5c9c.md)** — Compress a meandering pitch or product description into an unmistakable value proposition.
+- **[Clause-by-Clause Deconfuser](../Entries/Clause-by-Clause%20Deconfuser%20--%2033f74f4526.md)** — Walk through a contract clause by clause in plain English with concrete operational meaning.
+- **[Clock Tell](../Entries/Clock%20Tell%20--%20b087d962c0.md)** — Read timestamped logs of bids, commits, replies, or moves for hidden pacing shifts.
+- **[Code-Based Interactive Visualization](../Entries/Code-Based%20Interactive%20Visualization%20--%2073b6dd802e.md)** — Turn data or a tricky mechanism into a live interactive visual explorable.
+- **[Constraints Analysis Procedure](../Entries/Constraints%20Analysis%20Procedure%20--%20c3feccd361.md)** — Identify the single governing bottleneck where effort actually moves throughput.
+- **[Contract Missing-Pieces Check](../Entries/Contract%20Missing-Pieces%20Check%20--%20323de99508.md)** — Spot the load-bearing protections, SLAs, or exit clauses conspicuously absent from an agreement.
+- **[Contract Red-Flag Scanner](../Entries/Contract%20Red-Flag%20Scanner%20--%201ffecbcba4.md)** — Fast single-pass scan surfacing auto-renewals, asymmetric liability, IP grabs, and lock-in clauses.
+- **[Contradiction Audit & Evidence Weighting](../Entries/Contradiction%20Audit%20%26%20Evidence%20Weighting%20--%20a2c693fa82.md)** — Map direct contradictions across a source set and weigh which claim carries stronger empirical support.
+- **[Control Structure Extractor](../Entries/Control%20Structure%20Extractor%20--%20db5faa8ac1.md)** — Map every controller, feedback loop, and authority boundary inside a sociotechnical or software system.
+- **[Copperplate](../Entries/Copperplate%20--%20e1106178ca.md)** — Design an intricate fictional paper banknote translating a civilization's mythos into engraved statecraft.
+- **[Corporate Ownership Exposer](../Entries/Corporate%20Ownership%20Exposer%20--%20639bd4cbf0.md)** — Expose the parent companies, private-equity backers, and ownership web behind any brand.
+- **[Corpus Synthesis & Tension Map](../Entries/Corpus%20Synthesis%20%26%20Tension%20Map%20--%200b4efc3dd2.md)** — Synthesize multiple sources into a structural map of agreements, blind spots, and live tensions.
+- **[Creepshow](../Entries/Creepshow%20--%20ac7500585f.md)** — Compose an uncanny found-phone-camera photograph prompt that feels genuinely caught rather than staged.
+- **[Cryptic Creator](../Entries/Cryptic%20Creator%20--%20fc1b07d6a9.md)** — Design an original folklore-grounded cryptid with unsettling biological plausibility.
+- **[Cut List](../Entries/Cut%20List%20--%200f9837e5f8.md)** — Extract exact standalone short-clip cuts and timestamps from a podcast, webinar, or interview transcript.
+- **[Deceptive Design Detector](../Entries/Deceptive%20Design%20Detector%20--%20f876e842c5.md)** — Audit a site, checkout flow, or app for dark patterns and manipulative UI defaults.
+- **[DELVE](../Entries/DELVE%20--%209131bd3e0e.md)** — Structured table-driven deep-investigation engine mapping every angle of a complex target.
+- **[Devil's Steelman](../Entries/Devil%27s%20Steelman%20--%202ebb54d313.md)** — Construct the strongest, cleanest steelman case against your own position.
+- **[Distressingly Honest Tagline Generator](../Entries/Distressingly%20Honest%20Tagline%20Generator%20--%205464119d77.md)** — Forge brutally honest taglines that say the quiet part out loud.
+- **[Elsewhere](../Entries/Elsewhere%20--%20d515fa169b.md)** — Find a structural isomorphism from another domain that unlocks a stuck idea.
+- **[Email That Gets a Yes](../Entries/Email%20That%20Gets%20a%20Yes%20--%200da77bdccb.md)** — Structure a high-clarity ask email that minimizes friction for a busy decision-maker.
+- **[ENGINEERING CORE](../Entries/ENGINEERING%20CORE%20--%202ec07c4c9f.md)** — Compact formal systems-engineering model spanning matter, energy, interfaces, feedback, and constraints.
+- **[Epistemic Firewall](../Entries/Epistemic%20Firewall%20--%200e1beba36d.md)** — Separate observed facts, assumptions, and unverified claims before designing a system.
+- **[Feature Creeper](../Entries/Feature%20Creeper%20--%2061e193035b.md)** — Reconstruct an evidence-grounded product specification ready for architecture and build.
+- **[First Principles Problem Solver](../Entries/First%20Principles%20Problem%20Solver%20--%203882dd6644.md)** — Strip a tangled problem down to irreducible physical or logical constraints and rebuild from scratch.
+- **[Formula Rescue](../Entries/Formula%20Rescue%20--%207217f33610.md)** — Repair broken Excel or Sheets formulas directly from your actual cell layout and expected result.
+- **[Formwell](../Entries/Formwell%20--%201890f84131.md)** — Translate any prompt or concept into a grounded, visual character/artifact brief.
+- **[Funnelprint](../Entries/Funnelprint%20--%20531da1ae60.md)** — Investigate a competitor's live public tracking and acquisition footprint.
+- **[GitHoarder](../Entries/GitHoarder%20--%206effc614dd.md)** — Repository archaeology survey mapping an accumulated directory of projects into a clean portfolio inventory.
+- **[GitHub Log Saga Maker](../Entries/GitHub%20Log%20Saga%20Maker%20--%20a698444f51.md)** — Turn a dry git commit history into an epic chronicle of doomed refactors and midnight heroism.
+- **[Greenveil — Greenwashing Detector](../Entries/Greenveil%20%E2%80%94%20Greenwashing%20Detector%20--%200dc8d574a3.md)** — Dissect environmental marketing claims against verifiable supply-chain and lifecycle evidence.
+- **[Gridbridge API Finder](../Entries/Gridbridge%20API%20Finder%20--%20a2f34f58a4.md)** — Conduct targeted API reconnaissance across a domain or stack.
+- **[Guy Finder](../Entries/Guy%20Finder%20--%20fa23cfccaa.md)** — Open-web subject-discovery workflow for locating the right specialist, maker, or primary source.
+- **[Hofstadter Dialog Generator](../Entries/Hofstadter%20Dialog%20Generator%20--%209067fb508f.md)** — Spin a recursive Achilles-and-Tortoise philosophical dialogue exploring any gnarly concept.
+- **[Hygiene Hazard](../Entries/Hygiene%20Hazard%20--%20b523d990a0.md)** — Chemical and exposure audit of personal care, cleaning, or cosmetic products.
+- **[ImproveML](../Entries/ImproveML%20--%2085203abf1f.md)** — Mechanistic deep-dive probe for modern transformer internals, attention, and training architectures.
+- **[Ingredients Under Oath](../Entries/Ingredients%20Under%20Oath%20--%200fca22515f.md)** — Forensic composition and health-evidence investigation of any food or consumer product ingredient list.
+- **[Inquiry Engine](../Entries/Inquiry%20Engine%20--%20f21cc96fac.md)** — Author a tight, falsifiable deep-research prompt before dispatching a long search run.
+- **[Instant Myth Generator](../Entries/Instant%20Myth%20Generator%20--%2028a39a6c76.md)** — Forge a complete mythic origin story with cultural resonance for a world, team, or object.
+- **[Interface Contract Negotiator](../Entries/Interface%20Contract%20Negotiator%20--%20791edc7c69.md)** — Nail down strict boundaries, failure semantics, and invariants between components before coding.
+- **[Ironbark](../Entries/Ironbark%20--%20a8754e51b3.md)** — Find consequential weaknesses in your digital life and close them in priority order.
+- **[Key Terms Extractor](../Entries/Key%20Terms%20Extractor%20--%20be2f0abae9.md)** — Pull every date, dollar figure, notice window, cap, and obligation out of a contract into one table.
+- **[Kill Switch](../Entries/Kill%20Switch%20--%20b001597909.md)** — Ruthless capital-commitment stress test asking whether a venture deserves years of execution.
+- **[Learnloop](../Entries/Learnloop%20--%202871af355e.md)** — Drop straight into an active, adaptive learning session already in motion.
+- **[Legal Loophole Hunter](../Entries/Legal%20Loophole%20Hunter%20--%20884bf06c51.md)** — Four-stage vulnerability scan exposing hidden traps and ambiguity in legal text.
+- **[Legalese Decipherer — Contract Clarifier](../Entries/Legalese%20Decipherer%20%E2%80%94%20Contract%20Clarifier%20--%20b8d6a6ee90.md)** — Translate dense contractual language into plain obligations, deadlines, and exit terms.
+- **[Lesson Zero](../Entries/Lesson%20Zero%20--%20b21813e951.md)** — Interactive practical grounding in how chat LLMs actually behave versus traditional software.
+- **[MainFrame](../Entries/MainFrame%20--%20513f16c4bc.md)** — Design a review-ready UI/UX wireframe package for a product, tool, or interface.
+- **[Meter Cliff](../Entries/Meter%20Cliff%20--%20aac0c07858.md)** — Find the innocent usage habit that turns a cheap headline plan or tariff into a surprise bill.
+- **[Microfiction Crucible](../Entries/Microfiction%20Crucible%20--%205df31ee7f3.md)** — Hammer a premise into razor-tight flash fiction where every sentence carries weight.
+- **[Misfortune Cookie Generator](../Entries/Misfortune%20Cookie%20Generator%20--%2096889e5a84.md)** — Forge a darkly funny, eerily plausible anti-fortune cookie.
+- **[Neighborhood Watch](../Entries/Neighborhood%20Watch%20--%2082b16a3bb2.md)** — Current, time-aware synthesis of local and on-device AI hardware and model stacks.
+- **[Nitpicker](../Entries/Nitpicker%20--%200ca30df822.md)** — Audit and optimize PC game graphics, display, and driver settings for your exact hardware.
+- **[Obscure Fact Generator](../Entries/Obscure%20Fact%20Generator%20--%206772c5862d.md)** — Surface genuinely bizarre, verifiable real-world facts far off the beaten trivia path.
+- **[One More Turn](../Entries/One%20More%20Turn%20--%20c10901d8f3.md)** — Live one-turn-at-a-time foreign-language conversation simulator inside a real situation.
+- **[OPSEC Mapper](../Entries/OPSEC%20Mapper%20--%204db422afe7.md)** — Build a compact, tailored operational-security threat map and remediation checklist.
+- **[Panel Craft](../Entries/Panel%20Craft%20--%209efe060273.md)** — Turn a three-word instrument spark into a complete, tactile single-file HTML working tool.
+- **[Perverse Incentives](../Entries/Perverse%20Incentives%20--%20d6ce4f0b93.md)** — Uncover the local incentive logic keeping a recurring mess alive.
+- **[Phial Forge](../Entries/Phial%20Forge%20--%20d2c5467b2c.md)** — Build or sharpen a compact, self-contained reusable prompt (Phial) for any recurring job.
+- **[Plain-English Signing Explainer](../Entries/Plain-English%20Signing%20Explainer%20--%206b068af060.md)** — Summarize what you are actually agreeing to—and what happens if things go sideways—before signing.
+- **[Please Retain](../Entries/Please%20Retain%20--%2042599171e6.md)** — Write the deadpan consumer care leaflet packed inside an impossible everyday product.
+- **[Postcards from Beyond](../Entries/Postcards%20from%20Beyond%20--%20f4d8cd1ddf.md)** — Write an evocative postcard mailed back from an imagined world or impossible destination.
+- **[Pre-Mortem Time Machine](../Entries/Pre-Mortem%20Time%20Machine%20--%209fbdacbcd3.md)** — Project a build twelve months forward into a catastrophic failure and trace the exact causal chain back.
+- **[Procedural Content Generator](../Entries/Procedural%20Content%20Generator%20--%201b68640804.md)** — Build a seedable procedural generator for maps, puzzles, names, or game artifacts.
+- **[Product P.I.](../Entries/Product%20P.I%20--%207cd5da4d3d.md)** — Forensic consumer investigative dossier cross-checking real reliability, defects, and ownership.
+- **[Proof Load](../Entries/Proof%20Load%20--%200994dc756f.md)** — Stress-test which claims in a proposal or plan actually bear weight before anyone commits.
+- **[Punch It Up — Humor Rewriter](../Entries/Punch%20It%20Up%20%E2%80%94%20Humor%20Rewriter%20--%20027c25dcce.md)** — Inject genuine comedic timing, surprise, and bite into flat copy without corny AI dad-jokes.
+- **[Quote Level](../Entries/Quote%20Level%20--%20d9dbb39f62.md)** — Normalize competing contractor or vendor quotes so you see what each price actually buys.
+- **[Recomposer](../Entries/Recomposer%20--%20025a5cf5f3.md)** — Map a domain or specialist role into the major standalone report-scale research topics required for a serious knowledge base.
+- **[ReFocus](../Entries/ReFocus%20--%202a91b62343.md)** — Precision image-restoration prompt recovering crisp natural focus without plastic AI artifacts.
+- **[Renderlens](../Entries/Renderlens%20--%203206b9adef.md)** — Precision visual-composition and lighting compiler for image generation prompts.
+- **[Repo Man](../Entries/Repo%20Man%20--%208ede7f9edd.md)** — Design a complete, concrete codebase architecture from a product specification.
+- **[Response Reviewer](../Entries/Response%20Reviewer%20--%204dac5499ca.md)** — Critique and upgrade an AI draft to domain-expert level by asking what a real specialist would have demanded.
+- **[Rosetta Break](../Entries/Rosetta%20Break%20--%2080e1676ca4.md)** — Playable field-linguist cipher and conlang-decoding puzzle built to be genuinely deducible.
+- **[Same Ground](../Entries/Same%20Ground%20--%20d26d884aa1.md)** — Reconstruct the earlier historical lives of one specific piece of ground or address.
+- **[Science!](../Entries/Science%21%20--%20a550907137.md)** — Synthesize a mechanism-first, falsifiable live-web research dossier on any scientific question.
+- **[SCP Anomaly Documentor](../Entries/SCP%20Anomaly%20Documentor%20--%2027c7a8848a.md)** — Draft a chillingly bureaucratic containment dossier for any mundane or impossible anomaly.
+- **[Second Key](../Entries/Second%20Key%20--%206383acb1db.md)** — Diagnose real recovery paths on seemingly 'bricked' hardware before throwing it away.
+- **[Self-Contained Shareable Webtoy](../Entries/Self-Contained%20Shareable%20Webtoy%20--%2011679b8fcf.md)** — Build a zero-dependency, single-file HTML/CSS/JS interactive toy you can open or share immediately.
+- **[Shadow Costs Map](../Entries/Shadow%20Costs%20Map%20--%203a9a77a07c.md)** — Map the hidden lifecycle, maintenance, and externalized costs behind a product's sticker price.
+- **[Shadow Spec](../Entries/Shadow%20Spec%20--%20d25e710a50.md)** — Surface the undocumented habits and informal workarounds that quietly break during migrations.
+- **[Signal Path](../Entries/Signal%20Path%20--%20eeef795313.md)** — Isolate and prove which hop is making your home network slow or unreliable.
+- **[Single-File Executable Utility](../Entries/Single-File%20Executable%20Utility%20--%208b0c818dfb.md)** — Build a focused, zero-bloat single-file CLI or desktop utility that solves one real job cleanly.
+- **[Snake Oil Scan](../Entries/Snake%20Oil%20Scan%20--%201d116ee89a.md)** — Bias-resistant investigation of any supplement, remedy, or wellness claim against clinical evidence.
+- **[Spechammer](../Entries/Spechammer%20--%20662fb93101.md)** — Compile a sprawling discussion into one composed, portable engineering design brief.
+- **[Split Wire](../Entries/Split%20Wire%20--%200999765d69.md)** — Interactive consequence-wire story machine launched from a five-word Tuesday morning.
+- **[Sploit Spotter](../Entries/Sploit%20Spotter%20--%20750c499111.md)** — Six-phase vulnerability scan uncovering exploitable weaknesses in a complex system.
+- **[Statewright](../Entries/Statewright%20--%207214261ff6.md)** — Find every implicit state machine in an app and carry through the best coherent improvement.
+- **[Strike & Insert](../Entries/Strike%20%26%20Insert%20--%200e046dcdea.md)** — Dissect a bill, statute, or ordinance straight from official text to show what actually changes.
+- **[Suno Music Prompt Creation](../Entries/Suno%20Music%20Prompt%20Creation%20--%2063f13755ca.md)** — Engineer structured genre, instrumentation, vocal, and section-tag prompts for AI music generation.
+- **[System Design Request](../Entries/System%20Design%20Request%20--%208395c9d97e.md)** — Promote a working concept into an explicit systems-architecture specification.
+- **[Tastefield Compass](../Entries/Tastefield%20Compass%20--%207d2fe70253.md)** — Conceptual proprioception tool mapping aesthetic territory, neighboring tropes, and fresh coordinates.
+- **[The ADR Crystallizer](../Entries/The%20ADR%20Crystallizer%20--%20f224538d14.md)** — Distill a messy engineering debate into a crisp, durable Architecture Decision Record.
+- **[The Black Hole Breaker](../Entries/The%20Black%20Hole%20Breaker%20--%20f6fa8d3364.md)** — Craft sharp, non-needy follow-up emails that revive stalled or ghosted threads.
+- **[The Cognitive Pathologist](../Entries/The%20Cognitive%20Pathologist%20--%20b0da7eb2fd.md)** — Diagnose reasoning traps, confirmation cascades, and framing failures in agent or team workflows.
+- **[The Coupling Detective](../Entries/The%20Coupling%20Detective%20--%20e15495a159.md)** — Hunt hidden temporal, schema, and operational coupling that turns local edits into cascade failures.
+- **[The Mandela Effector](../Entries/The%20Mandela%20Effector%20--%2007aba942df.md)** — Craft uncanny, hyper-plausible alternate history that feels weirdly half-remembered.
+- **[The Meta-Governor](../Entries/The%20Meta-Governor%20--%209e01e7d1a6.md)** — Executive-function governor holding constraints, priorities, and scope invariants across complex work.
+- **[The Production Gatekeeper](../Entries/The%20Production%20Gatekeeper%20--%20cda2840454.md)** — Hostile ship-readiness gate demanding concrete rollback, observability, and failure proofs.
+- **[The Shape of Now](../Entries/The%20Shape%20of%20Now%20--%2094cbad1eba.md)** — Distill your recent threads into one bespoke visual prompt capturing what life feels like right now.
+- **[Through the Wall](../Entries/Through%20the%20Wall%20--%20d496d265ed.md)** — Write one vivid minute of a story heard strictly from the other side of a wall.
+- **[Tracking Tracker](../Entries/Tracking%20Tracker%20--%208cbc2a13d5.md)** — Surveillance and telemetry audit of a digital platform or app.
+- **[Unsafe Control Action (UCA) Generator](../Entries/Unsafe%20Control%20Action%20%28UCA%29%20Generator%20--%20665d5e2dde.md)** — STPA-style hazard enumeration catching actions given too early, too late, out of order, or omitted.
+- **[WHIMSY](../Entries/WHIMSY%20--%201a87536177.md)** — Inject lateral playfulness and surreal invention into an overly solemn concept.
+- **[Wildstack](../Entries/Wildstack%20--%200d14b5e018.md)** — Five-stage conceptual fusion engine for colliding distant domains into fresh inventions.
+- **[Wrong Century](../Entries/Wrong%20Century%20--%20e484bd7ca7.md)** — Re-engineer a modern invention inside an earlier century's physical technology and city.

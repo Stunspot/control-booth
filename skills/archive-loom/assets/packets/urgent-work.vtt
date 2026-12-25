@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Our incident desk sometimes must interrupt planned work. A production outage cannot wait for the next ordinary slot.
+
+00:00:08.000 --> 00:00:16.000
+We reserve one urgent slot. The duty lead states why it is urgent, and names the planned work being displaced.
+
+00:00:16.000 --> 00:00:24.000
+If every request uses the urgent slot, the exception has become the real queue. We review that pattern each week.
+
+00:00:24.000 --> 00:00:32.000
+Finishing still matters, but time to restore service matters too. One throughput count cannot express both goals.
+
+00:00:32.000 --> 00:00:40.000
+These rules describe our incident desk. They do not establish which interrupt policy an editing team should use.

@@ -1,0 +1,17 @@
+{
+  "name": "signalhouse",
+  "product_name": "Signalhouse — The Trust-First Creator Content and Business Operating System",
+  "version": "0.6.2",
+  "description": "A stateful creator-business operating system that turns real material and audience evidence into trustworthy content, participation, owned assets, and resilient revenue.",
+  "entrypoint": "SKILL.md",
+  "hosts": [
+    "codex",
+    "claude"
+  ],
+  "runtime": {
+    "python": ">=3.9",
+    "dependencies": []
+  },
+  "publication": "manual_only",
+  "license": "Proprietary"
+}

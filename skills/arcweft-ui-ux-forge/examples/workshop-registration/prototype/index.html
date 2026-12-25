@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Workshop registration — synthetic UI/UX prototype</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to registration</a>
+  <header class="hero">
+    <div class="page-shell">
+      <p class="eyebrow">Arcweft UI/UX Forge proof case</p>
+      <h1>Choose a community workshop</h1>
+      <p class="lede">Inspect an available session, a full session with a waitlist, and an expired session—then exercise recovery and self-service cancellation.</p>
+      <p class="boundary"><strong>Interactive prototype:</strong> use synthetic data only. Nothing is registered, transmitted, emailed, tracked, or stored beyond this browser tab.</p>
+    </div>
+  </header>
+  <main id="main-content" class="page-shell" tabindex="-1">
+    <section class="context-card" aria-labelledby="time-heading">
+      <div>
+        <p class="eyebrow">Time clarity</p>
+        <h2 id="time-heading">Times are shown for this device</h2>
+        <p id="time-zone-copy">Detecting this browser's time-zone setting…</p>
+      </div>
+      <dl class="context-facts">
+        <div><dt>Device time zone</dt><dd id="device-time-zone">Detecting…</dd></div>
+        <div><dt>Stable reference</dt><dd>UTC appears beside every session</dd></div>
+      </dl>
+    </section>
+    <section id="registration-panel" class="surface" aria-labelledby="registration-heading">
+      <p class="step-label">Registration</p>
+      <h2 id="registration-heading" tabindex="-1">Reserve a synthetic place</h2>
+      <p>Required fields are marked with <span aria-hidden="true">*</span><span class="sr-only">an asterisk</span>.</p>
+      <div id="state-notice" class="state-notice" role="status" aria-live="polite" tabindex="-1">Choose an available session to register or a full session to join its waitlist.</div>
+      <form id="registration-form" novalidate>
+        <div id="error-summary" class="error-summary" role="alert" tabindex="-1" hidden>
+          <h3>Check the highlighted details</h3>
+          <ul id="error-list"></ul>
+        </div>
+        <fieldset id="session-group" class="form-section" tabindex="-1" aria-describedby="session-help session-error">
+          <legend>1. Choose a session <span aria-hidden="true">*</span></legend>
+          <p id="session-help" class="field-help">Availability is synthetic and never changes. Your device time appears first; UTC remains visible as a reference.</p>
+          <p id="session-error" class="field-error" hidden></p>
+          <div id="session-list" class="session-grid"></div>
+        </fieldset>
+        <fieldset class="form-section">
+          <legend>2. Add synthetic contact details</legend>
+          <div class="contact-grid">
+            <div class="field">
+              <label for="attendee-name">Name <span aria-hidden="true">*</span></label>
+              <input id="attendee-name" name="attendeeName" type="text" autocomplete="off" required aria-describedby="name-help name-error" aria-errormessage="name-error">
+              <p id="name-help" class="field-help">Use an invented name, such as Avery Example.</p>
+              <p id="name-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="attendee-email">Email <span aria-hidden="true">*</span></label>
+              <input id="attendee-email" name="attendeeEmail" type="email" inputmode="email" autocomplete="off" required aria-describedby="email-help email-error" aria-errormessage="email-error">
+              <p id="email-help" class="field-help">Use a reserved synthetic address, such as avery@example.invalid.</p>
+              <p id="email-error" class="field-error" hidden></p>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset class="form-section">
+          <legend>3. Choose optional support</legend>
+          <div class="choice-row">
+            <input id="accommodation-requested" name="accommodationRequested" type="checkbox">
+            <label for="accommodation-requested">I want to request an access accommodation</label>
+          </div>
+          <div id="accommodation-panel" class="conditional-panel" hidden>
+            <label for="accommodation-details">What functional support would help? <span aria-hidden="true">*</span></label>
+            <p id="accommodation-privacy" class="privacy-note"><strong>Privacy boundary:</strong> share only the access need, such as live captions. Do not share a diagnosis or medical history. This proof stores synthetic text only in this tab and sends nothing.</p>
+            <textarea id="accommodation-details" name="accommodationDetails" rows="3" aria-describedby="accommodation-privacy accommodation-error" aria-errormessage="accommodation-error"></textarea>
+            <p id="accommodation-error" class="field-error" hidden></p>
+          </div>
+          <div class="choice-row">
+            <input id="reminder-email" name="reminderEmail" type="checkbox">
+            <label for="reminder-email">Email me one reminder 24 hours before</label>
+          </div>
+          <p class="field-help">Optional and off by default. This prototype does not send a reminder.</p>
+        </fieldset>
+        <div class="action-stack">
+          <button id="submit-button" class="button button-primary" type="submit">Choose a session first</button>
+          <button id="interrupt-button" class="button button-secondary" type="button">Simulate interruption</button>
+          <button id="load-synthetic-button" class="button button-quiet" type="button">Load synthetic example</button>
+          <button id="clear-draft-button" class="button button-quiet" type="button">Clear synthetic draft</button>
+        </div>
+        <p id="draft-status" class="draft-status" role="status" aria-live="polite">No synthetic draft saved yet.</p>
+      </form>
+    </section>
+    <section id="interruption-panel" class="surface" aria-labelledby="interruption-heading" hidden>
+      <p class="step-label">Interrupted</p>
+      <h2 id="interruption-heading" tabindex="-1">Your synthetic draft can be resumed</h2>
+      <p>The form has been hidden to simulate an interruption. When session storage is available, the same draft also survives a reload in this tab.</p>
+      <button id="resume-button" class="button button-primary" type="button">Resume registration</button>
+    </section>
+    <section id="confirmation-panel" class="surface" aria-labelledby="confirmation-heading" hidden>
+      <p class="step-label">Synthetic result</p>
+      <h2 id="confirmation-heading" tabindex="-1">Your place is represented in this prototype</h2>
+      <p id="confirmation-boundary" class="boundary">No real registration or waitlist entry was created.</p>
+      <dl class="confirmation-grid">
+        <div><dt>Reference</dt><dd id="confirmation-id"></dd></div>
+        <div><dt>Session</dt><dd id="confirmation-session"></dd></div>
+        <div><dt>Your device time</dt><dd id="confirmation-time"></dd></div>
+        <div><dt>Reminder</dt><dd id="confirmation-reminder"></dd></div>
+        <div><dt>Access request</dt><dd id="confirmation-accommodation"></dd></div>
+      </dl>
+      <button id="cancel-registration-button" class="button button-secondary" type="button">Cancel synthetic registration</button>
+      <div id="cancel-confirmation" class="conditional-panel danger-panel" hidden>
+        <h3 id="cancel-confirmation-heading" tabindex="-1">Confirm cancellation</h3>
+        <p id="cancel-confirmation-copy">This removes only the synthetic local draft.</p>
+        <div class="action-row">
+          <button id="keep-place-button" class="button button-secondary" type="button">Keep my place</button>
+          <button id="confirm-cancellation-button" class="button button-danger" type="button">Confirm cancellation</button>
+        </div>
+      </div>
+    </section>
+    <section id="cancelled-panel" class="surface" aria-labelledby="cancelled-heading" hidden>
+      <p class="step-label">Cancelled</p>
+      <h2 id="cancelled-heading" tabindex="-1">The synthetic place has been cancelled</h2>
+      <p id="cancelled-copy">No staff contact was required, and no real system was changed.</p>
+      <button id="register-again-button" class="button button-primary" type="button">Register again</button>
+    </section>
+    <aside class="evidence-boundary" aria-labelledby="evidence-heading">
+      <h2 id="evidence-heading">What this artifact cannot prove</h2>
+      <p>It does not establish participant usability, assistive-technology behavior, cross-browser support, accessibility compliance, privacy or security sufficiency, production readiness, notification delivery, capacity integrity, or user and business outcomes.</p>
+    </aside>
+    <section id="self-test-panel" class="surface" aria-labelledby="self-test-heading" hidden>
+      <h2 id="self-test-heading">Synthetic self-test result</h2>
+      <pre id="self-test-results"></pre>
+    </section>
+    <noscript><p class="boundary">JavaScript is required to operate this local prototype. The design documents remain available without it.</p></noscript>
+  </main>
+  <footer class="page-shell footer"><p>Synthetic workshop-registration proof case. No remote dependencies or live service.</p></footer>
+</body>
+</html>

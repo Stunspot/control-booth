@@ -1,0 +1,72 @@
+{
+  "title": "Accountable exceptions across editing and incident work",
+  "source_hashes": {
+    "s-9fae05b0cd7ba047f81c6718": "d5159e973369df7e9f66c897c696238a033036d208c4af2c0c10af479674a132",
+    "s-cb9fdccffd854cc1dc5c3783": "d52af288b7b389914094e21f0199c051311488463580d8a0a2d02ca31c61c8c8"
+  },
+  "concepts": [],
+  "relations": [
+    {
+      "from": "example-recorded-exception",
+      "to": "example-urgent-slot",
+      "type": "analogy",
+      "explanation": "Both synthetic accounts make an exception explicit and bounded. The editing trigger is blocked progress; the incident trigger is restoration urgency. This shared design structure does not establish an identical optimal policy.",
+      "origin": "model_inferred",
+      "anchors": [
+        {
+          "source_id": "s-9fae05b0cd7ba047f81c6718",
+          "start": 24,
+          "end": 40
+        },
+        {
+          "source_id": "s-cb9fdccffd854cc1dc5c3783",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "source_id": "s-cb9fdccffd854cc1dc5c3783",
+          "start": 32,
+          "end": 40
+        }
+      ]
+    },
+    {
+      "from": "example-outcome-choice",
+      "to": "example-revisable-limit",
+      "type": "reframes",
+      "explanation": "The incident example highlights why a local editing throughput rule cannot be transferred without comparing success criteria. The accounts are complementary under different conditions, not a demonstrated contradiction.",
+      "origin": "model_inferred",
+      "anchors": [
+        {
+          "source_id": "s-9fae05b0cd7ba047f81c6718",
+          "start": 16,
+          "end": 40
+        },
+        {
+          "source_id": "s-cb9fdccffd854cc1dc5c3783",
+          "start": 24,
+          "end": 40
+        }
+      ]
+    },
+    {
+      "from": "example-real-queue",
+      "to": "example-recorded-exception",
+      "type": "applies_to",
+      "explanation": "Reviewing repeated exception use is a possible transferable question for blocked editing work; the incident source motivates this model inference but provides no editing-team evidence.",
+      "origin": "model_inferred",
+      "anchors": [
+        {
+          "source_id": "s-9fae05b0cd7ba047f81c6718",
+          "start": 24,
+          "end": 32
+        },
+        {
+          "source_id": "s-cb9fdccffd854cc1dc5c3783",
+          "start": 16,
+          "end": 24
+        }
+      ]
+    }
+  ]
+}

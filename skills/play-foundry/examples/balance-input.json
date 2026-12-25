@@ -1,0 +1,36 @@
+{
+  "weapons": [
+    {
+      "name": "Illustrative recoil bolt; invented tuning inputs",
+      "damage": 35,
+      "interval_seconds": 0.5,
+      "hit_probability": 0.5,
+      "target_hp": 100
+    },
+    {
+      "name": "Illustrative heavy bolt; compare before playtesting",
+      "damage": 70,
+      "interval_seconds": 1.2,
+      "hit_probability": 0.8,
+      "target_hp": 100
+    }
+  ],
+  "progression": [
+    {"level": 1, "xp_required": 100, "xp_per_minute": 50},
+    {"level": 2, "xp_required": 250, "xp_per_minute": 75},
+    {"level": 3, "xp_required": 450, "xp_per_minute": 100}
+  ],
+  "loot": [
+    {"name": "Illustrative relic; no pity", "probability_per_attempt": 0.1, "attempts": 30},
+    {"name": "Same relic; guaranteed by attempt 20", "probability_per_attempt": 0.1, "attempts": 30, "hard_pity_attempt": 20}
+  ],
+  "economy": {
+    "currency": "illustrative coins",
+    "starting_balance": 20,
+    "steps": [
+      {"label": "First room and purchase", "earned": 15, "spent": 25},
+      {"label": "Second room and purchase", "earned": 10, "spent": 30},
+      {"label": "Boss reward", "earned": 50, "spent": 0}
+    ]
+  }
+}

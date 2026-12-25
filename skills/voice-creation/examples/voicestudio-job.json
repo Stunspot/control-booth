@@ -1,0 +1,31 @@
+{
+  "voice": {
+    "authorization_note": "Upstream demonstration voice for an initial audition; replace with your authorized selected profile.",
+    "mode": "preset"
+  },
+  "format": "voice-creation-job/v1",
+  "output_dir": "takes",
+  "segments": [
+    {
+      "text": "We have a working voice connection. Let us hear what this character can do.",
+      "id": "line-0001",
+      "direction": "Speak slowly and happily."
+    }
+  ],
+  "settings": {},
+  "backend": {
+    "billing": "no-charge",
+    "name": "external",
+    "direction_support": "prose",
+    "voice_id": "demo0001",
+    "model_revision": "Fun-CosyVoice3-0.5B-2512",
+    "tool": "VoiceStudio local HTTP",
+    "route_id": "voicestudio-cosyvoice3",
+    "location": "local"
+  },
+  "title": "VoiceStudio directed audition",
+  "policy": {
+    "billing": "no-charge",
+    "location": "local"
+  }
+}

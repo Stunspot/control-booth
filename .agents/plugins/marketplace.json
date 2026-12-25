@@ -1,0 +1,20 @@
+{
+  "name": "control-booth-local",
+  "interface": {
+    "displayName": "Control Booth — Cal Riggs (Nova 7.0 Engine)"
+  },
+  "plugins": [
+    {
+      "name": "control-booth",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

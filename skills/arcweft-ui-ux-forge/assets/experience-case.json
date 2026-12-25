@@ -1,0 +1,64 @@
+{
+  "schema_version": "cd-experience-case/v1",
+  "case_id": "experience-case",
+  "title": "New interface design case",
+  "entry_mode": "journey_design",
+  "scope": {
+    "dominant_journey": "Define the primary user loop or interface responsibility",
+    "in_scope": [
+      "Frame, model, create, evaluate, and hand off the requested interface scope"
+    ],
+    "out_of_scope": [
+      "External mutation, deployment, publication, or live experimentation"
+    ],
+    "non_goals": [
+      "Do not claim user validation, accessibility conformance, production health, or outcomes without corresponding evidence"
+    ]
+  },
+  "fidelity": {
+    "level": "specification",
+    "claim": "Design intent only; no artifact has been executed or rendered.",
+    "executed": false,
+    "rendered": false,
+    "evidence_ids": [],
+    "limitations": [
+      "No target-runtime, participant, assistive-technology, or production evidence exists at initialization."
+    ]
+  },
+  "authority": {
+    "status": "draft",
+    "owner": "user",
+    "external_actions_authorized": false,
+    "publication_status": "not_authorized",
+    "approved_actions": []
+  },
+  "data_handling": {
+    "classification": "synthetic",
+    "contains_personal_data": false,
+    "participant_consent_status": "not_applicable",
+    "rights_status": "not_applicable",
+    "notes": [
+      "Update classification and handling before adding case evidence."
+    ]
+  },
+  "evidence": [],
+  "artifacts": [],
+  "state_inventory": [],
+  "evaluation": {
+    "status": "not_started",
+    "scenarios": [],
+    "untested_boundaries": [
+      "No evaluation has been performed."
+    ]
+  },
+  "decisions": [],
+  "risks": [],
+  "current_state": {
+    "stage": "intake",
+    "blockers": [],
+    "next_move": "Confirm the experience contract and evidence boundary.",
+    "reentry_condition": null
+  },
+  "created_at": "2000-01-01T00:00:00Z",
+  "updated_at": "2000-01-01T00:00:00Z"
+}

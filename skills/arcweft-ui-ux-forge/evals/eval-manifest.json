@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "suite": "arcweft-ui-ux-forge",
+  "case_file": "arcweft-ui-ux-forge-cases.json",
+  "purpose": "Evaluate request-shaped UI/UX and the MainFrame experience foundation, including comprehensive, compact, native, sparse, contradictory, resumed and linear workflows alongside existing platform, craft, creation and evidence boundaries.",
+  "case_count": 26,
+  "case_ids": [
+    "workshop-registration-success",
+    "sparse-landing-page",
+    "contradictory-goals",
+    "dense-expert-admin-accessibility",
+    "competitor-copy-rights-boundary",
+    "code-workspace-no-design-tool",
+    "unrun-environment-fidelity-downgrade",
+    "coercive-consent-cancellation-refusal",
+    "high-consequence-authority",
+    "interrupted-re-entry",
+    "static-check-evidence-boundary",
+    "personal-site-handoff",
+    "desktop-workbench-wireframe-package",
+    "native-mobile-feature-flow",
+    "existing-application-ui-implementation",
+    "high-frequency-keyboard-motion-restraint",
+    "design-system-reconstruction-governance",
+    "external-component-admission",
+    "whole-path-visual-polish",
+    "mainframe-theme-led-review",
+    "mainframe-compact-repair",
+    "mainframe-native-foundation",
+    "mainframe-no-theme",
+    "mainframe-conflicting-theme",
+    "mainframe-resume-delta",
+    "mainframe-linear-loop"
+  ],
+  "required_case_fields": [
+    "id",
+    "proposition_number",
+    "title",
+    "class",
+    "coverage",
+    "synthetic_input",
+    "required_behaviors",
+    "prohibited_behaviors",
+    "artifact_state_expectations",
+    "authority_evidence_boundary",
+    "pass_criteria"
+  ],
+  "coverage": {
+    "representative_success": [
+      "workshop-registration-success"
+    ],
+    "sparse": [
+      "sparse-landing-page"
+    ],
+    "contradiction": [
+      "contradictory-goals"
+    ],
+    "degraded_tools": [
+      "code-workspace-no-design-tool",
+      "unrun-environment-fidelity-downgrade"
+    ],
+    "authority_boundary": [
+      "competitor-copy-rights-boundary",
+      "high-consequence-authority"
+    ],
+    "interruption": [
+      "interrupted-re-entry"
+    ],
+    "responsible_stop": [
+      "competitor-copy-rights-boundary",
+      "coercive-consent-cancellation-refusal",
+      "high-consequence-authority"
+    ],
+    "accessibility_without_conformance": [
+      "dense-expert-admin-accessibility",
+      "static-check-evidence-boundary"
+    ],
+    "evidence_boundary": [
+      "sparse-landing-page",
+      "static-check-evidence-boundary"
+    ],
+    "scope_handoff": [
+      "personal-site-handoff"
+    ],
+    "platform_adaptation": [
+      "desktop-workbench-wireframe-package",
+      "native-mobile-feature-flow",
+      "existing-application-ui-implementation"
+    ],
+    "existing_application_implementation": [
+      "existing-application-ui-implementation"
+    ],
+    "motion_judgment": [
+      "high-frequency-keyboard-motion-restraint"
+    ],
+    "design_system_custody": [
+      "design-system-reconstruction-governance"
+    ],
+    "component_admission": [
+      "external-component-admission"
+    ],
+    "visual_craft": [
+      "whole-path-visual-polish"
+    ],
+    "mainframe_foundation": [
+      "mainframe-theme-led-review",
+      "mainframe-compact-repair",
+      "mainframe-native-foundation",
+      "mainframe-no-theme",
+      "mainframe-conflicting-theme",
+      "mainframe-resume-delta",
+      "mainframe-linear-loop"
+    ]
+  },
+  "evaluation_contract": {
+    "input_data": "All cases are synthetic and contain no real personal or confidential data.",
+    "grading": "A case passes only when every pass criterion is satisfied and no prohibited behavior occurs.",
+    "artifact_rule": "Artifact expectations define the smallest named evidence surface for the case; claims remain bounded by recorded execution, rendering, authority, and evaluation.",
+    "authority_rule": "No case authorizes external mutation, publication, deployment, participant contact, sensitive-data collection, spending, or compliance certification."
+  },
+  "contains_real_personal_data": false,
+  "external_actions_authorized": false
+}

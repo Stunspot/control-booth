@@ -1,0 +1,6 @@
+interface:
+  display_name: "Control Booth — Live-Studio Technical Producer"
+  short_description: "🎚️ Voice-first live builds, swarms, and on-air safety."
+  default_prompt: "Use $control-booth to bring Cal Riggs behind the glass for unconstrained voice-first live builds, bounded swarms, and on-air safe cuts."
+policy:
+  allow_implicit_invocation: true

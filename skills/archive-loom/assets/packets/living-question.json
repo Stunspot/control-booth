@@ -1,0 +1,76 @@
+{
+  "title": "How should an exception preserve a useful work limit?",
+  "question": "What should we make visible before permitting a workflow exception?",
+  "requirements": [
+    {
+      "id": "trigger-owner",
+      "title": "Identify the triggering condition and decision responsibility"
+    },
+    {
+      "id": "displacement",
+      "title": "Identify displaced or blocked commitments"
+    },
+    {
+      "id": "outcomes",
+      "title": "Choose outcome measures and review conditions"
+    },
+    {
+      "id": "optimal-number",
+      "title": "Establish an empirically optimal capacity limit"
+    }
+  ],
+  "coverage": [
+    {
+      "requirement_id": "trigger-owner",
+      "source_ids": [
+        "s-9fae05b0cd7ba047f81c6718",
+        "s-cb9fdccffd854cc1dc5c3783"
+      ],
+      "concept_ids": [
+        "example-recorded-exception",
+        "example-urgent-slot"
+      ],
+      "status": "partial",
+      "explanation": "Both synthetic descriptions name triggers; only the incident account names a duty lead. They illustrate considerations without proving effectiveness."
+    },
+    {
+      "requirement_id": "displacement",
+      "source_ids": [
+        "s-9fae05b0cd7ba047f81c6718",
+        "s-cb9fdccffd854cc1dc5c3783"
+      ],
+      "concept_ids": [
+        "example-visible-commitments",
+        "example-urgent-slot"
+      ],
+      "status": "supported",
+      "explanation": "The selected fixtures explicitly describe recorded blockage and named displaced work. Supported means coverage of this illustrative question, not external empirical validation."
+    },
+    {
+      "requirement_id": "outcomes",
+      "source_ids": [
+        "s-9fae05b0cd7ba047f81c6718",
+        "s-cb9fdccffd854cc1dc5c3783"
+      ],
+      "concept_ids": [
+        "example-revisable-limit",
+        "example-real-queue",
+        "example-outcome-choice"
+      ],
+      "status": "supported",
+      "explanation": "The fixtures name completion, restoration time and review. Actual measured outcomes are absent."
+    },
+    {
+      "requirement_id": "optimal-number",
+      "source_ids": [],
+      "concept_ids": [],
+      "status": "missing",
+      "explanation": "After reading both forty-second synthetic transcripts, no actual trial data or comparative optimum is available."
+    }
+  ],
+  "status": "open",
+  "source_hashes": {
+    "s-9fae05b0cd7ba047f81c6718": "d5159e973369df7e9f66c897c696238a033036d208c4af2c0c10af479674a132",
+    "s-cb9fdccffd854cc1dc5c3783": "d52af288b7b389914094e21f0199c051311488463580d8a0a2d02ca31c61c8c8"
+  }
+}

@@ -1,0 +1,43 @@
+# <Product> design companion
+
+Status: draft or accepted. Scope: <the surfaces this file governs>. Updated: <date>.
+Authority: <product/brand decisions, token file, component source and revisions>.
+
+## Purpose and character
+
+Describe the audience, primary job and useful emotional character in a few concrete sentences. Name the visual relations that express it: hierarchy, density, rhythm, material and emphasis. Ground the direction in this product's use.
+
+## Composition and navigation
+
+Explain the main view, the user's entry and return, content priority, sizing and narrow/wide or native-window adaptation. Link the actual journey and state model when one exists.
+
+## Semantic visual roles
+
+| Role | Value or canonical token | Use and relevant state |
+| --- | --- | --- |
+| Canvas and surfaces | <reference> | <base, raised, overlay> |
+| Text and muted text | <reference> | <hierarchy and contrast pairs> |
+| Action and focus | <reference> | <default, hover, focus, pressed, disabled> |
+| Status | <reference> | <success, warning, error, informational> |
+| Type | <reference> | <family, size, line height, weight, fallback and rights> |
+| Space and density | <reference> | <rhythm, targets, long content and zoom> |
+| Shape and depth | <reference> | <corners, borders, elevation and restraint> |
+| Motion | <reference> | <purpose, interruption and reduced-motion equivalent> |
+
+Keep values in their canonical source. Label recovered relations as declared, observed, inferred or assumed.
+
+## Components and behavior
+
+For each important component, link its owned source or exact library revision. State semantics, anatomy, variants, keyboard/focus behavior, content limits and relevant empty/loading/error/recovery states. Use the existing primitive that owns those behaviors.
+
+## Assets and source references
+
+Record selected asset/font/component origins, versions, licenses, attribution and local custody. Describe the relationship borrowed from an inspiration reference while keeping this product's expression original.
+
+## Verification and open decisions
+
+Name the representative task, surfaces/states actually inspected, theme/contrast and input checks, unresolved choices and owner. Distinguish design intent, compiled implementation and observed interface behavior.
+
+## Use in the current build
+
+Read this companion explicitly before composing the affected surface. Reconcile it with the maintained tokens and component code, make the requested change, inspect the actual result and update only decisions the change has earned. Preserve uncertainty as uncertainty.

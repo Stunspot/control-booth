@@ -1,0 +1,395 @@
+{
+  "product": "signalhouse",
+  "version": "0.5.0",
+  "title": "Signalhouse",
+  "subtitle": "Choose the version you want to share.",
+  "home_env": "SIGNALHOUSE_HOME",
+  "record_name": "creator record",
+  "record_extension": ".yaml",
+  "primary": "New creator record",
+  "skins": [
+    {
+      "id": "studio",
+      "name": "Broadcast Studio Â· dark"
+    },
+    {
+      "id": "press",
+      "name": "Copper Letterpress"
+    }
+  ],
+  "groups": [
+    "Creator",
+    "Strategy",
+    "Draft",
+    "Calendar & gates",
+    "Outcomes"
+  ],
+  "boundary": "The planned calendar is a local plan; no platform is connected. Published records an explicitly reported human publication. Results remain supplied observations. Saved files are native JSON-compatible creator-record YAML.",
+  "fields": [
+    {
+      "key": "creator.name",
+      "label": "Creator name",
+      "group": "Creator"
+    },
+    {
+      "key": "creator.niche",
+      "label": "Niche / audience context",
+      "group": "Creator"
+    },
+    {
+      "key": "creator.point_of_view",
+      "label": "Point of view",
+      "type": "textarea",
+      "group": "Creator"
+    },
+    {
+      "key": "creator.voice_evidence",
+      "label": "Voice evidence (JSON references)",
+      "type": "json",
+      "group": "Creator"
+    },
+    {
+      "key": "creator.constraints",
+      "label": "Constraints (JSON)",
+      "type": "json",
+      "group": "Creator"
+    },
+    {
+      "key": "creator.energy_budget",
+      "label": "Sustainable energy / time budget",
+      "group": "Creator"
+    },
+    {
+      "key": "audience.hypotheses",
+      "label": "Audience hypotheses (JSON)",
+      "type": "json",
+      "group": "Strategy"
+    },
+    {
+      "key": "audience.evidence",
+      "label": "Observed audience evidence (JSON)",
+      "type": "json",
+      "group": "Strategy"
+    },
+    {
+      "key": "strategy.creator_thesis",
+      "label": "Creator thesis",
+      "type": "textarea",
+      "group": "Strategy"
+    },
+    {
+      "key": "strategy.pillars",
+      "label": "Content pillars (JSON)",
+      "type": "json",
+      "group": "Strategy"
+    },
+    {
+      "key": "strategy.two_week_rhythm",
+      "label": "Two-week rhythm (JSON)",
+      "type": "json",
+      "group": "Strategy"
+    },
+    {
+      "key": "content_items.0.id",
+      "label": "Content identity",
+      "group": "Draft"
+    },
+    {
+      "key": "content_items.0.family",
+      "label": "Content family / series",
+      "group": "Draft"
+    },
+    {
+      "key": "content_items.0.channel",
+      "label": "Platform / channel",
+      "group": "Draft"
+    },
+    {
+      "key": "content_items.0.title",
+      "label": "Draft title / hook",
+      "group": "Draft"
+    },
+    {
+      "key": "content_items.0.body",
+      "label": "Draft body",
+      "type": "textarea",
+      "group": "Draft"
+    },
+    {
+      "key": "content_items.0.lineage",
+      "label": "Sources / parent content (JSON)",
+      "type": "json",
+      "group": "Draft"
+    },
+    {
+      "key": "content_items.0.assets",
+      "label": "Asset references â€” one per line",
+      "type": "textarea",
+      "group": "Draft"
+    },
+    {
+      "key": "content_items.0.status",
+      "label": "Content disposition",
+      "group": "Calendar & gates",
+      "options": [
+        "drafted",
+        "reviewed",
+        "approved",
+        "scheduled",
+        "published",
+        "measured",
+        "learned"
+      ]
+    },
+    {
+      "key": "content_items.0.scheduled_for",
+      "label": "Planned local date / time (include zone)",
+      "group": "Calendar & gates"
+    },
+    {
+      "key": "content_items.0.human_approval",
+      "label": "Human authority for approved / scheduled / published",
+      "group": "Calendar & gates",
+      "type": "boolean"
+    },
+    {
+      "key": "content_items.0.currentness",
+      "label": "Platform evidence currentness",
+      "group": "Calendar & gates",
+      "options": [
+        "observed",
+        "inferred",
+        "stale",
+        "unknown"
+      ]
+    },
+    {
+      "key": "content_items.0.rights_status",
+      "label": "Rights status",
+      "group": "Calendar & gates",
+      "options": [
+        "clear",
+        "unclear",
+        "not_applicable"
+      ]
+    },
+    {
+      "key": "content_items.0.disclosure_status",
+      "label": "Disclosure status",
+      "group": "Calendar & gates",
+      "options": [
+        "complete",
+        "needed",
+        "not_applicable",
+        "unknown"
+      ]
+    },
+    {
+      "key": "content_items.0.gates",
+      "label": "Composition / ecology / integrity / business review (JSON)",
+      "group": "Calendar & gates",
+      "type": "json"
+    },
+    {
+      "key": "content_items.0.publication_url",
+      "label": "Reported publication URL",
+      "group": "Outcomes"
+    },
+    {
+      "key": "content_items.0.published_at",
+      "label": "Reported publication time",
+      "group": "Outcomes"
+    },
+    {
+      "key": "content_items.0.results",
+      "label": "Supplied outcome observations (JSON)",
+      "group": "Outcomes",
+      "type": "json"
+    },
+    {
+      "key": "measurement.interpretations",
+      "label": "Interpretations (JSON, distinct from counts)",
+      "group": "Outcomes",
+      "type": "json"
+    },
+    {
+      "key": "learnings",
+      "label": "Learnings / next decisions (JSON)",
+      "group": "Outcomes",
+      "type": "json"
+    },
+    {
+      "key": "participation.bridge",
+      "label": "Consensual participation / owned-asset bridge",
+      "group": "Outcomes",
+      "type": "textarea"
+    }
+  ],
+  "blank": {
+    "signalhouse_version": "0.2.0",
+    "title": "",
+    "creator": {
+      "name": "",
+      "niche": "",
+      "point_of_view": "",
+      "voice_evidence": [],
+      "constraints": [],
+      "energy_budget": "",
+      "non_negotiables": []
+    },
+    "inputs": [],
+    "audience": {
+      "hypotheses": [],
+      "evidence": [],
+      "unknowns": []
+    },
+    "platform": {
+      "observations": [],
+      "assumptions": []
+    },
+    "strategy": {
+      "creator_thesis": "",
+      "pillars": [],
+      "signature_archetype": "",
+      "two_week_rhythm": [],
+      "diagnostic": []
+    },
+    "content_items": [
+      {
+        "id": "draft-1",
+        "title": "",
+        "family": "",
+        "channel": "X",
+        "body": "",
+        "assets": "",
+        "lineage": [],
+        "status": "drafted",
+        "currentness": "unknown",
+        "rights_status": "unclear",
+        "disclosure_status": "unknown",
+        "human_approval": false,
+        "gates": {},
+        "results": {}
+      }
+    ],
+    "participation": {
+      "plan": [],
+      "ugc": [],
+      "bridge": ""
+    },
+    "business": {
+      "owned_assets": [],
+      "offers": [],
+      "offer_fit": "not_yet",
+      "clickpath": [],
+      "revenue_risks": []
+    },
+    "measurement": {
+      "metric_definitions": [],
+      "experiments": [],
+      "results": [],
+      "interpretations": []
+    },
+    "governance": {
+      "rights": [],
+      "disclosures": [],
+      "approvals": [],
+      "risks": []
+    },
+    "learnings": []
+  },
+  "example": {
+    "signalhouse_version": "0.2.0",
+    "title": "Example â€¢ The workbench letter",
+    "creator": {
+      "name": "Example creator",
+      "niche": "People who make things",
+      "point_of_view": "Show the result, then the stubborn bit that made it interesting.",
+      "voice_evidence": [],
+      "constraints": [
+        "Example only â€” replace with your actual material"
+      ],
+      "energy_budget": "Two thoughtful pieces a week",
+      "non_negotiables": []
+    },
+    "inputs": [],
+    "audience": {
+      "hypotheses": [
+        "Readers want concrete craft discoveries"
+      ],
+      "evidence": [],
+      "unknowns": [
+        "No audience evidence supplied"
+      ]
+    },
+    "platform": {
+      "observations": [],
+      "assumptions": []
+    },
+    "strategy": {
+      "creator_thesis": "A working notebook that earns its place in the reader's week.",
+      "pillars": [
+        "Results",
+        "Useful failures",
+        "Open questions"
+      ],
+      "signature_archetype": "Workbench letter",
+      "two_week_rhythm": [
+        {
+          "day": "Tuesday",
+          "channel": "Newsletter",
+          "purpose": "One useful result"
+        },
+        {
+          "day": "Friday",
+          "channel": "X",
+          "purpose": "A concrete discovery"
+        }
+      ],
+      "diagnostic": []
+    },
+    "content_items": [
+      {
+        "id": "example-letter",
+        "title": "The hinge was the whole problem",
+        "family": "Workbench letters",
+        "channel": "Newsletter",
+        "body": "Example draft, not the user's lived experience. Replace this with a specific result and its source material.",
+        "assets": "",
+        "lineage": [],
+        "status": "drafted",
+        "currentness": "unknown",
+        "rights_status": "unclear",
+        "disclosure_status": "unknown",
+        "human_approval": false,
+        "gates": {},
+        "results": {}
+      }
+    ],
+    "participation": {
+      "plan": [],
+      "ugc": [],
+      "bridge": "Invite readers to share their own stubborn hinge."
+    },
+    "business": {
+      "owned_assets": [],
+      "offers": [],
+      "offer_fit": "not_yet",
+      "clickpath": [],
+      "revenue_risks": []
+    },
+    "measurement": {
+      "metric_definitions": [],
+      "experiments": [],
+      "results": [],
+      "interpretations": []
+    },
+    "governance": {
+      "rights": [],
+      "disclosures": [],
+      "approvals": [],
+      "risks": []
+    },
+    "learnings": []
+  }
+}

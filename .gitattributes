@@ -15,3 +15,5 @@
 *.ico binary
 *.webp binary
 *.mp4 binary
+*.icns binary
+*.sqlite3 binary
